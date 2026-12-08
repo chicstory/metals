@@ -1,0 +1,1528 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>9대 금속·원자재 일일 통합 브리핑 (2026-12-08)</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: #f8fafc;
+            color: #1e293b;
+            margin: 0;
+            padding: 24px 16px;
+            display: flex;
+            justify-content: center;
+        }
+        .container {
+            max-width: 1020px;
+            width: 100%;
+        }
+        .btn-copy-main {
+            background: linear-gradient(135deg, #03c75a 0%, #02b04f 100%);
+            color: white;
+            border: none;
+            padding: 12px 22px;
+            font-size: 15px;
+            font-weight: bold;
+            border-radius: 8px;
+            cursor: pointer;
+            box-shadow: 0 2px 6px rgba(3, 199, 90, 0.3);
+            transition: transform 0.1s, box-shadow 0.1s;
+        }
+        .btn-copy-main:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 4px 10px rgba(3, 199, 90, 0.4);
+        }
+        .btn-copy-main:active {
+            transform: translateY(0);
+        }
+        .toast {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            background: #1e293b;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            display: none;
+            z-index: 9999;
+            font-size: 14px;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        .memo-board {
+            background: white;
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 24px;
+            border: 1px solid #e2e8f0;
+            border-top: 4px solid #2563eb;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.02);
+        }
+        .memo-input {
+            background: #f8fafc;
+            border: 1px solid #cbd5e1;
+            color: #1e293b;
+            padding: 9px 12px;
+            border-radius: 8px;
+            font-size: 14px;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+        .memo-input:focus {
+            border-color: #2563eb;
+            background: #ffffff;
+        }
+        .memo-btn {
+            background: #2563eb;
+            color: white;
+            font-weight: 600;
+            border: none;
+            padding: 9px 18px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 14px;
+            white-space: nowrap;
+            transition: background-color 0.2s, transform 0.1s;
+        }
+        .memo-btn:hover {
+            background: #1d4ed8;
+            transform: translateY(-1px);
+        }
+        .memo-btn:active {
+            transform: translateY(0);
+        }
+        .memo-item {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            padding: 10px 14px;
+            border-radius: 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- 메인 헤더 -->
+        <header style="background: white; border-radius: 12px; padding: 24px; margin-bottom: 24px; border: 1px solid #e2e8f0; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
+            <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 12px;">
+                <div>
+                    <h1 style="margin: 0; font-size: 26px; color: #0f172a;">📊 9대 금속·원자재 일일 통합 브리핑</h1>
+                    <div style="margin-top: 6px; color: #64748b; font-size: 14px;">발행일시: <strong>2026-12-08 (2026-12-08 08:20:09)</strong> | 위치: <code>thepathlab/resources/2026-12-08/</code></div>
+                </div>
+                <div style="background: #f1f5f9; padding: 8px 14px; border-radius: 8px; font-size: 13px; color: #334155; text-align: right;">
+                    <div>기준 환율: <strong style="color: #0284c7;">1 USD = 1,323.6원</strong></div>
+                    <div style="font-size: 11px; color: #64748b;">출처: 네이버 금융 (하나은행 고시환율)</div>
+                </div>
+            </div>
+            <div style="margin-top: 14px; padding-top: 14px; border-top: 1px solid #f1f5f9; font-size: 13.5px; color: #475569; display: flex; justify-content: space-between; align-items: center;">
+                <span>💡 블로그 글 작성 시 아래 표나 각 자원별 분석 텍스트를 복사하여 활용하세요.</span>
+                <a href="./11%EB%8C%80%EC%9E%90%EC%9B%90_%ED%99%98%EC%82%B0%EC%8B%9C%EC%84%B8_2026-12-08.csv" download style="color: #0284c7; text-decoration: none; font-weight: 500;">📥 원본 시세 CSV 다운로드</a>
+            </div>
+        </header>
+
+        <!-- 조달청 가격표 섹션 -->
+        
+        <section style="background: white; border-radius: 12px; padding: 24px; margin-bottom: 24px; border: 1px solid #e2e8f0;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;">
+                <h2 style="margin: 0; font-size: 18px; color: #1e293b;">🏛️ 오늘자 조달청(PPS) 원자재 판매가격 고시표</h2>
+                <a href="https://www.pps.go.kr/bichuk/index.do" target="_blank" style="font-size: 13px; color: #2563eb; text-decoration: none; font-weight: 500;">조달청 비축물자 누리집 바로가기 ↗</a>
+            </div>
+            <div style="text-align: center; background: #f8fafc; padding: 12px; border-radius: 8px; border: 1px solid #e2e8f0;">
+                <img src="./%EC%A1%B0%EB%8B%AC%EC%B2%AD_%EC%9B%90%EC%9E%90%EC%9E%AC_%ED%8C%90%EB%A7%A4%EA%B0%80%EA%B2%A9_2026-12-08.png" alt="조달청 판매가격표" style="max-width: 100%; height: auto; border-radius: 6px;">
+            </div>
+        </section>
+        
+
+        <!-- 💰 복사용 네이버 블로그 표 섹션 -->
+        <section style="background: white; border-radius: 12px; padding: 24px; margin-bottom: 24px; border: 1px solid #e2e8f0; border-top: 4px solid #03c75a;">
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 12px;">
+                <div>
+                    <h2 style="margin: 0; font-size: 20px; color: #0f172a;">💰 9대 금속·원자재 원화 환산 시장가 및 스크랩 매입 추정가</h2>
+                    <div style="color: #64748b; font-size: 13px; margin-top: 4px;">네이버 블로그 스마트에디터에 100% 호환되는 표준 HTML 테이블입니다.</div>
+                </div>
+                <button onclick="copyPriceTable()" class="btn-copy-main">📋 네이버 블로그용 표 클립보드 복사</button>
+            </div>
+
+            <!-- 안내 배너 -->
+            <div style="background: #f8fafc; border-radius: 8px; padding: 12px 16px; margin-bottom: 14px; font-size: 13px; line-height: 1.6; color: #475569; border: 1px solid #e2e8f0;">
+                • <strong>환산 기준</strong>: 귀금속(금·은) 및 PGM(팔라듐·로듐·백금)은 <strong>g당 원화 단가(원/g)</strong> (1 troy oz = 31.1035g, 금 1돈 = 3.75g), 일반 산업금속(구리·철스크랩·알루미늄·납)은 <strong>kg당 원화 단가(원/kg)</strong> 환산<br>
+                • <strong>♻️ 스크랩 매입 추정가 (70~80%)</strong>: 원자재 순수 시세 대비 가공·정제 마진 및 감모율을 감안하여 통상 시장 시세의 <strong>70% ~ 80% 수준</strong>으로 형성됩니다.<br>
+                • <strong>복사 방법</strong>: 위 초록색 <strong>[표 클립보드 복사]</strong> 버튼을 누르거나, 표 전체를 마우스로 드래그(Ctrl+C)한 뒤 네이버 블로그에 Ctrl+V 하시면 깨짐 없이 깔끔하게 표로 붙여넣어집니다.
+            </div>
+
+            <!-- 실제 복사 대상 테이블 -->
+            <div style="overflow-x: auto;">
+                
+    <table id="naver-copy-table" style="border-collapse: collapse; width: 100%; font-family: 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif; font-size: 14px; text-align: center; margin: 16px 0; border: 2px solid #9ca3af; background-color: #ffffff;">
+        <thead>
+            <tr style="background-color: #f3f4f6; border-bottom: 2px solid #4b5563;">
+                <th style="padding: 12px 8px; border: 1px solid #dee2e6; font-weight: bold; color: #1f2937;">구분</th>
+                <th style="padding: 12px 8px; border: 1px solid #dee2e6; font-weight: bold; color: #1f2937;">자원명</th>
+                <th style="padding: 12px 8px; border: 1px solid #dee2e6; font-weight: bold; color: #1f2937;">영문명</th>
+                <th style="padding: 12px 8px; border: 1px solid #dee2e6; font-weight: bold; color: #1f2937;">국제 종가</th>
+                <th style="padding: 12px 8px; border: 1px solid #dee2e6; font-weight: bold; color: #1d4ed8;">원화 환산 시장가</th>
+                <th style="padding: 12px 8px; border: 1px solid #dee2e6; font-weight: bold; color: #b45309;">♻️ 스크랩 매입 추정가 (70~80%)</th>
+                <th style="padding: 12px 8px; border: 1px solid #dee2e6; font-weight: bold; color: #1f2937;">단위</th>
+            </tr>
+        </thead>
+        <tbody>
+            
+        <tr style="border-bottom: 1px solid #e5e7eb; transition: background-color 0.2s;">
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; background-color: #f9fafb; font-weight: 600;">🥉 비철금속</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-weight: bold; color: #111827;">구리</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; color: #6b7280; font-size: 13px;">Copper</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-family: monospace; font-size: 14px;">$5.5413 / Lb</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-weight: bold; color: #1d4ed8; font-size: 15px; background-color: #eff6ff;">**16,170원** *(▲ +195원, +1.2%)*</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-weight: bold; color: #b45309; font-size: 15px; background-color: #fffbeb;">**11,319원 ~ 12,936원**</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; color: #4b5563; font-weight: 500;">원/kg</td>
+        </tr>
+        <tr style="border-bottom: 1px solid #e5e7eb; transition: background-color 0.2s;">
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; background-color: #f9fafb; font-weight: 600;">🏗️ 철·스크랩</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-weight: bold; color: #111827;">철·철스크랩</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; color: #6b7280; font-size: 13px;">Steel Scrap</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-family: monospace; font-size: 14px;">$396.00 / T</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-weight: bold; color: #1d4ed8; font-size: 15px; background-color: #eff6ff;">**524원** *(- 0원, 0.0%)*</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-weight: bold; color: #b45309; font-size: 15px; background-color: #fffbeb;">**367원 ~ 419원**</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; color: #4b5563; font-weight: 500;">원/kg</td>
+        </tr>
+        <tr style="border-bottom: 1px solid #e5e7eb; transition: background-color 0.2s;">
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; background-color: #f9fafb; font-weight: 600;">🥫 비철금속</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-weight: bold; color: #111827;">알루미늄</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; color: #6b7280; font-size: 13px;">Aluminum</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-family: monospace; font-size: 14px;">$2,817.43 / T</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-weight: bold; color: #1d4ed8; font-size: 15px; background-color: #eff6ff;">**3,729원** *(▼ -18원, -0.5%)*</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-weight: bold; color: #b45309; font-size: 15px; background-color: #fffbeb;">**2,610원 ~ 2,983원**</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; color: #4b5563; font-weight: 500;">원/kg</td>
+        </tr>
+        <tr style="border-bottom: 1px solid #e5e7eb; transition: background-color 0.2s;">
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; background-color: #f9fafb; font-weight: 600;">🛡️ 비철금속</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-weight: bold; color: #111827;">아연</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; color: #6b7280; font-size: 13px;">Zinc</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-family: monospace; font-size: 14px;">$3,486.00 / T</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-weight: bold; color: #1d4ed8; font-size: 15px; background-color: #eff6ff;">**4,614원** *(▼ -10원, -0.2%)*</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-weight: bold; color: #b45309; font-size: 15px; background-color: #fffbeb;">**3,230원 ~ 3,691원**</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; color: #4b5563; font-weight: 500;">원/kg</td>
+        </tr>
+        <tr style="border-bottom: 1px solid #e5e7eb; transition: background-color 0.2s;">
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; background-color: #f9fafb; font-weight: 600;">🥫 비철금속</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-weight: bold; color: #111827;">주석</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; color: #6b7280; font-size: 13px;">Tin</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-family: monospace; font-size: 14px;">$41,170.00 / T</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-weight: bold; color: #1d4ed8; font-size: 15px; background-color: #eff6ff;">**54,493원** *(▼ -1,862원, -3.3%)*</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-weight: bold; color: #b45309; font-size: 15px; background-color: #fffbeb;">**38,145원 ~ 43,594원**</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; color: #4b5563; font-weight: 500;">원/kg</td>
+        </tr>
+        <tr style="border-bottom: 1px solid #e5e7eb; transition: background-color 0.2s;">
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; background-color: #f9fafb; font-weight: 600;">🔋 비철금속</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-weight: bold; color: #111827;">납</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; color: #6b7280; font-size: 13px;">Lead</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-family: monospace; font-size: 14px;">$1,884.35 / T</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-weight: bold; color: #1d4ed8; font-size: 15px; background-color: #eff6ff;">**2,494원** *(▲ +20원, +0.8%)*</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-weight: bold; color: #b45309; font-size: 15px; background-color: #fffbeb;">**1,746원 ~ 1,995원**</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; color: #4b5563; font-weight: 500;">원/kg</td>
+        </tr>
+        <tr style="border-bottom: 1px solid #e5e7eb; transition: background-color 0.2s;">
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; background-color: #f9fafb; font-weight: 600;">🥇 귀금속</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-weight: bold; color: #111827;">금</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; color: #6b7280; font-size: 13px;">Gold</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-family: monospace; font-size: 14px;">$3,781.22 / oz</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-weight: bold; color: #1d4ed8; font-size: 15px; background-color: #eff6ff;">**160,909원** *(▲ +1,744원, +1.1%)*</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-weight: bold; color: #b45309; font-size: 15px; background-color: #fffbeb;">**112,636원 ~ 128,727원**</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; color: #4b5563; font-weight: 500;">원/g</td>
+        </tr>
+        <tr style="border-bottom: 1px solid #e5e7eb; transition: background-color 0.2s;">
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; background-color: #f9fafb; font-weight: 600;">🥈 귀금속</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-weight: bold; color: #111827;">은</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; color: #6b7280; font-size: 13px;">Silver</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-family: monospace; font-size: 14px;">$45.72 / oz</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-weight: bold; color: #1d4ed8; font-size: 15px; background-color: #eff6ff;">**1,946원** *(▲ +8원, +0.4%)*</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-weight: bold; color: #b45309; font-size: 15px; background-color: #fffbeb;">**1,362원 ~ 1,557원**</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; color: #4b5563; font-weight: 500;">원/g</td>
+        </tr>
+        <tr style="border-bottom: 1px solid #e5e7eb; transition: background-color 0.2s;">
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; background-color: #f9fafb; font-weight: 600;">💍 PGM (백금족)</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-weight: bold; color: #111827;">백금</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; color: #6b7280; font-size: 13px;">Platinum</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-family: monospace; font-size: 14px;">$1,348.30 / oz</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-weight: bold; color: #1d4ed8; font-size: 15px; background-color: #eff6ff;">**57,377원** *(▼ -454원, -0.8%)*</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-weight: bold; color: #b45309; font-size: 15px; background-color: #fffbeb;">**40,164원 ~ 45,901원**</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; color: #4b5563; font-weight: 500;">원/g</td>
+        </tr>
+        <tr style="border-bottom: 1px solid #e5e7eb; transition: background-color 0.2s;">
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; background-color: #f9fafb; font-weight: 600;">🚗 PGM (백금족)</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-weight: bold; color: #111827;">팔라듐</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; color: #6b7280; font-size: 13px;">Palladium</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-family: monospace; font-size: 14px;">$947.50 / oz</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-weight: bold; color: #1d4ed8; font-size: 15px; background-color: #eff6ff;">**40,321원** *(▼ -836원, -2.0%)*</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-weight: bold; color: #b45309; font-size: 15px; background-color: #fffbeb;">**28,224원 ~ 32,256원**</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; color: #4b5563; font-weight: 500;">원/g</td>
+        </tr>
+        <tr style="border-bottom: 1px solid #e5e7eb; transition: background-color 0.2s;">
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; background-color: #f9fafb; font-weight: 600;">💎 PGM (백금족)</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-weight: bold; color: #111827;">로듐</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; color: #6b7280; font-size: 13px;">Rhodium</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-family: monospace; font-size: 14px;">$8,800.00 / oz</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-weight: bold; color: #1d4ed8; font-size: 15px; background-color: #eff6ff;">**374,482원** *(▲ +519원, +0.1%)*</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; font-weight: bold; color: #b45309; font-size: 15px; background-color: #fffbeb;">**262,137원 ~ 299,585원**</td>
+            <td style="padding: 12px 8px; border: 1px solid #dee2e6; text-align: center; color: #4b5563; font-weight: 500;">원/g</td>
+        </tr>
+        </tbody>
+    </table>
+    
+            </div>
+            <!-- 💬 문의사항 바로가기 안내 링크 -->
+            <div style="margin-top: 14px; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 8px; padding: 10px 16px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
+                <div style="font-size: 13px; color: #1e40af; display: flex; align-items: center; gap: 6px;">
+                    <span style="font-size: 15px;">💬</span>
+                    <span>시황 추가 요청, 스크랩 단가 제보, 운영자 문의사항이 있으신가요?</span>
+                </div>
+                <a href="#memoBoardSection" style="background: #2563eb; color: #ffffff; text-decoration: none; padding: 6px 13px; border-radius: 6px; font-size: 12.5px; font-weight: 600; white-space: nowrap; transition: 0.2s;">
+                    익명 한줄 메모 남기기 ↓
+                </a>
+            </div>
+        </section>
+
+        <!-- 📋 빠른 목차 네비게이션 -->
+        <section style="background: white; border-radius: 12px; padding: 20px 24px; margin-bottom: 24px; border: 1px solid #e2e8f0;">
+            <h2 style="margin: 0 0 14px 0; font-size: 17px; color: #1e293b;">📋 오늘자 9대 자원별 시황 요약 목차</h2>
+            <div style="overflow-x: auto;">
+                <table style="width: 100%; border-collapse: collapse; font-size: 14px;">
+                    <thead>
+                        <tr style="border-bottom: 2px solid #e2e8f0; color: #64748b; font-size: 13px;">
+                            <th style="padding: 8px; text-align: center;">번호</th>
+                            <th style="padding: 8px; text-align: left;">자원명</th>
+                            <th style="padding: 8px; text-align: left;">영문명</th>
+                            <th style="padding: 8px; text-align: center;">원화 환산 시장가</th>
+                            <th style="padding: 8px; text-align: center;">스크랩 추정가 (70~80%)</th>
+                            <th style="padding: 8px; text-align: center;">수집 기사</th>
+                            <th style="padding: 8px; text-align: center;">바로가기</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        
+        <tr style="border-bottom: 1px solid #f3f4f6;">
+            <td style="padding: 10px; text-align: center; color: #6b7280;">1</td>
+            <td style="padding: 10px; font-weight: bold;"><a href="#metal-1" style="color: #111827; text-decoration: none;">🥉 구리</a></td>
+            <td style="padding: 10px; color: #6b7280; font-size: 13px;">Copper</td>
+            <td style="padding: 10px; text-align: center; font-weight: 600; color: #1d4ed8;">16,170 원/kg</td>
+            <td style="padding: 10px; text-align: center; font-weight: 600; color: #b45309;">11,319 ~ 12,936 원/kg</td>
+            <td style="padding: 10px; text-align: center; color: #4b5563;">80건</td>
+            <td style="padding: 10px; text-align: center;"><a href="#metal-1" style="color: #2563eb; font-weight: 500; text-decoration: none;">이동 ↓</a></td>
+        </tr>
+        <tr style="border-bottom: 1px solid #f3f4f6;">
+            <td style="padding: 10px; text-align: center; color: #6b7280;">2</td>
+            <td style="padding: 10px; font-weight: bold;"><a href="#metal-2" style="color: #111827; text-decoration: none;">🏗️ 철·철스크랩</a></td>
+            <td style="padding: 10px; color: #6b7280; font-size: 13px;">Steel Scrap</td>
+            <td style="padding: 10px; text-align: center; font-weight: 600; color: #1d4ed8;">524 원/kg</td>
+            <td style="padding: 10px; text-align: center; font-weight: 600; color: #b45309;">367 ~ 419 원/kg</td>
+            <td style="padding: 10px; text-align: center; color: #4b5563;">12건</td>
+            <td style="padding: 10px; text-align: center;"><a href="#metal-2" style="color: #2563eb; font-weight: 500; text-decoration: none;">이동 ↓</a></td>
+        </tr>
+        <tr style="border-bottom: 1px solid #f3f4f6;">
+            <td style="padding: 10px; text-align: center; color: #6b7280;">3</td>
+            <td style="padding: 10px; font-weight: bold;"><a href="#metal-3" style="color: #111827; text-decoration: none;">🥫 알루미늄</a></td>
+            <td style="padding: 10px; color: #6b7280; font-size: 13px;">Aluminum</td>
+            <td style="padding: 10px; text-align: center; font-weight: 600; color: #1d4ed8;">3,729 원/kg</td>
+            <td style="padding: 10px; text-align: center; font-weight: 600; color: #b45309;">2,610 ~ 2,983 원/kg</td>
+            <td style="padding: 10px; text-align: center; color: #4b5563;">92건</td>
+            <td style="padding: 10px; text-align: center;"><a href="#metal-3" style="color: #2563eb; font-weight: 500; text-decoration: none;">이동 ↓</a></td>
+        </tr>
+        <tr style="border-bottom: 1px solid #f3f4f6;">
+            <td style="padding: 10px; text-align: center; color: #6b7280;">4</td>
+            <td style="padding: 10px; font-weight: bold;"><a href="#metal-4" style="color: #111827; text-decoration: none;">🛡️ 아연</a></td>
+            <td style="padding: 10px; color: #6b7280; font-size: 13px;">Zinc</td>
+            <td style="padding: 10px; text-align: center; font-weight: 600; color: #1d4ed8;">4,614 원/kg</td>
+            <td style="padding: 10px; text-align: center; font-weight: 600; color: #b45309;">3,230 ~ 3,691 원/kg</td>
+            <td style="padding: 10px; text-align: center; color: #4b5563;">60건</td>
+            <td style="padding: 10px; text-align: center;"><a href="#metal-4" style="color: #2563eb; font-weight: 500; text-decoration: none;">이동 ↓</a></td>
+        </tr>
+        <tr style="border-bottom: 1px solid #f3f4f6;">
+            <td style="padding: 10px; text-align: center; color: #6b7280;">5</td>
+            <td style="padding: 10px; font-weight: bold;"><a href="#metal-5" style="color: #111827; text-decoration: none;">🥫 주석</a></td>
+            <td style="padding: 10px; color: #6b7280; font-size: 13px;">Tin</td>
+            <td style="padding: 10px; text-align: center; font-weight: 600; color: #1d4ed8;">54,493 원/kg</td>
+            <td style="padding: 10px; text-align: center; font-weight: 600; color: #b45309;">38,145 ~ 43,594 원/kg</td>
+            <td style="padding: 10px; text-align: center; color: #4b5563;">79건</td>
+            <td style="padding: 10px; text-align: center;"><a href="#metal-5" style="color: #2563eb; font-weight: 500; text-decoration: none;">이동 ↓</a></td>
+        </tr>
+        <tr style="border-bottom: 1px solid #f3f4f6;">
+            <td style="padding: 10px; text-align: center; color: #6b7280;">6</td>
+            <td style="padding: 10px; font-weight: bold;"><a href="#metal-6" style="color: #111827; text-decoration: none;">🔋 납</a></td>
+            <td style="padding: 10px; color: #6b7280; font-size: 13px;">Lead</td>
+            <td style="padding: 10px; text-align: center; font-weight: 600; color: #1d4ed8;">2,494 원/kg</td>
+            <td style="padding: 10px; text-align: center; font-weight: 600; color: #b45309;">1,746 ~ 1,995 원/kg</td>
+            <td style="padding: 10px; text-align: center; color: #4b5563;">0건</td>
+            <td style="padding: 10px; text-align: center;"><a href="#metal-6" style="color: #2563eb; font-weight: 500; text-decoration: none;">이동 ↓</a></td>
+        </tr>
+        <tr style="border-bottom: 1px solid #f3f4f6;">
+            <td style="padding: 10px; text-align: center; color: #6b7280;">7</td>
+            <td style="padding: 10px; font-weight: bold;"><a href="#metal-7" style="color: #111827; text-decoration: none;">🥇 금</a></td>
+            <td style="padding: 10px; color: #6b7280; font-size: 13px;">Gold</td>
+            <td style="padding: 10px; text-align: center; font-weight: 600; color: #1d4ed8;">160,909 원/g</td>
+            <td style="padding: 10px; text-align: center; font-weight: 600; color: #b45309;">112,636 ~ 128,727 원/g</td>
+            <td style="padding: 10px; text-align: center; color: #4b5563;">101건</td>
+            <td style="padding: 10px; text-align: center;"><a href="#metal-7" style="color: #2563eb; font-weight: 500; text-decoration: none;">이동 ↓</a></td>
+        </tr>
+        <tr style="border-bottom: 1px solid #f3f4f6;">
+            <td style="padding: 10px; text-align: center; color: #6b7280;">8</td>
+            <td style="padding: 10px; font-weight: bold;"><a href="#metal-8" style="color: #111827; text-decoration: none;">🥈 은</a></td>
+            <td style="padding: 10px; color: #6b7280; font-size: 13px;">Silver</td>
+            <td style="padding: 10px; text-align: center; font-weight: 600; color: #1d4ed8;">1,946 원/g</td>
+            <td style="padding: 10px; text-align: center; font-weight: 600; color: #b45309;">1,362 ~ 1,557 원/g</td>
+            <td style="padding: 10px; text-align: center; color: #4b5563;">89건</td>
+            <td style="padding: 10px; text-align: center;"><a href="#metal-8" style="color: #2563eb; font-weight: 500; text-decoration: none;">이동 ↓</a></td>
+        </tr>
+        <tr style="border-bottom: 1px solid #f3f4f6;">
+            <td style="padding: 10px; text-align: center; color: #6b7280;">9</td>
+            <td style="padding: 10px; font-weight: bold;"><a href="#metal-9" style="color: #111827; text-decoration: none;">💍 백금</a></td>
+            <td style="padding: 10px; color: #6b7280; font-size: 13px;">Platinum</td>
+            <td style="padding: 10px; text-align: center; font-weight: 600; color: #1d4ed8;">57,377 원/g</td>
+            <td style="padding: 10px; text-align: center; font-weight: 600; color: #b45309;">40,164 ~ 45,901 원/g</td>
+            <td style="padding: 10px; text-align: center; color: #4b5563;">27건</td>
+            <td style="padding: 10px; text-align: center;"><a href="#metal-9" style="color: #2563eb; font-weight: 500; text-decoration: none;">이동 ↓</a></td>
+        </tr>
+        <tr style="border-bottom: 1px solid #f3f4f6;">
+            <td style="padding: 10px; text-align: center; color: #6b7280;">10</td>
+            <td style="padding: 10px; font-weight: bold;"><a href="#metal-10" style="color: #111827; text-decoration: none;">🚗 팔라듐</a></td>
+            <td style="padding: 10px; color: #6b7280; font-size: 13px;">Palladium</td>
+            <td style="padding: 10px; text-align: center; font-weight: 600; color: #1d4ed8;">40,321 원/g</td>
+            <td style="padding: 10px; text-align: center; font-weight: 600; color: #b45309;">28,224 ~ 32,256 원/g</td>
+            <td style="padding: 10px; text-align: center; color: #4b5563;">25건</td>
+            <td style="padding: 10px; text-align: center;"><a href="#metal-10" style="color: #2563eb; font-weight: 500; text-decoration: none;">이동 ↓</a></td>
+        </tr>
+        <tr style="border-bottom: 1px solid #f3f4f6;">
+            <td style="padding: 10px; text-align: center; color: #6b7280;">11</td>
+            <td style="padding: 10px; font-weight: bold;"><a href="#metal-11" style="color: #111827; text-decoration: none;">💎 로듐</a></td>
+            <td style="padding: 10px; color: #6b7280; font-size: 13px;">Rhodium</td>
+            <td style="padding: 10px; text-align: center; font-weight: 600; color: #1d4ed8;">374,482 원/g</td>
+            <td style="padding: 10px; text-align: center; font-weight: 600; color: #b45309;">262,137 ~ 299,585 원/g</td>
+            <td style="padding: 10px; text-align: center; color: #4b5563;">3건</td>
+            <td style="padding: 10px; text-align: center;"><a href="#metal-11" style="color: #2563eb; font-weight: 500; text-decoration: none;">이동 ↓</a></td>
+        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 9대 자원별 상세 카드 리스트 -->
+        
+        <div id="metal-1" class="metal-card" style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 24px; margin-bottom: 28px; box-shadow: 0 2px 4px rgba(0,0,0,0.03);">
+            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #f3f4f6; padding-bottom: 12px; margin-bottom: 16px;">
+                <h2 style="margin: 0; font-size: 22px; color: #111827;">🥉 1. 구리 <span style="font-size: 16px; color: #6b7280; font-weight: normal;">(Copper)</span></h2>
+                <span style="background: #e0f2fe; color: #0369a1; padding: 4px 10px; border-radius: 20px; font-size: 12px; font-weight: 600;">비철금속</span>
+            </div>
+
+            <!-- 단가 뱃지 -->
+            <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 18px;">
+                <div style="background: #f3f4f6; padding: 10px 14px; border-radius: 8px; flex: 1; min-width: 160px;">
+                    <div style="font-size: 12px; color: #6b7280;">국제 종가</div>
+                    <div style="font-size: 16px; font-weight: bold; color: #111827; margin-top: 2px;">$5.5413 / Lb</div>
+                </div>
+                <div style="background: #eff6ff; padding: 10px 14px; border-radius: 8px; flex: 1; min-width: 180px; border: 1px solid #bfdbfe;">
+                    <div style="font-size: 12px; color: #1d4ed8; font-weight: 500;">원화 환산 시장가</div>
+                    <div style="font-size: 17px; font-weight: bold; color: #1e40af; margin-top: 2px;">16,170 원/kg</div>
+                </div>
+                <div style="background: #fffbeb; padding: 10px 14px; border-radius: 8px; flex: 1; min-width: 200px; border: 1px solid #fde68a;">
+                    <div style="font-size: 12px; color: #b45309; font-weight: 500;">♻️ 스크랩 매입 추정가 (70~80%)</div>
+                    <div style="font-size: 17px; font-weight: bold; color: #92400e; margin-top: 2px;">11,319 ~ 12,936 원/kg</div>
+                </div>
+            </div>
+
+            <!-- 차트 -->
+            
+            <div style="margin: 18px 0; text-align: center; background: #ffffff; padding: 14px; border-radius: 8px; border: 1px solid #e5e7eb;">
+                <div style="font-weight: 600; font-size: 14px; color: #4b5563; margin-bottom: 8px; text-align: left;">📈 Trading Economics 1년 종가 시세 차트</div>
+                <img src="./%5B%EA%B5%AC%EB%A6%AC%5D_1%EB%85%84_%EC%8B%9C%EC%84%B8%EC%B0%A8%ED%8A%B8_2026-12-08.png" alt="구리 차트" style="max-width: 100%; height: auto; border-radius: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.08);">
+                <div style="font-size: 12px; color: #9ca3af; margin-top: 6px; text-align: right;"><a href="https://tradingeconomics.com/commodity/copper" target="_blank" style="color: #9ca3af;">Trading Economics 바로가기 ↗</a></div>
+            </div>
+
+            <!-- 뉴스 목록 -->
+            <div style="margin: 18px 0;">
+                <h3 style="font-size: 16px; color: #1f2937; margin-bottom: 10px;">📰 최근 주요 뉴스 요약 및 출처 (80건)</h3>
+                <ul style="padding-left: 20px; margin: 0;">
+                    
+                <li style="margin-bottom: 12px;">
+                    <a href="https://www.mining.com/eldorado-gold-starts-copper-concentrate-shipments-from-skouries-mine-to-aurubis-smelter/" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">Eldorado Gold starts copper concentrate shipments from Skouries mine to Aurubis smelter ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">Mining.com (RSS)</span> | 일시: Mon, 07 Dec 2026 20:50:06 +0000</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">Commencement of shipments brings Skouries concentrate into the European processing market....</div>
+                </li>
+                <li style="margin-bottom: 12px;">
+                    <a href="https://www.mining.com/latin-metals-lands-42-6-million-peru-copper-deal-with-minsur/" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">Latin Metals lands $42.6 million Peru copper deal with Minsur ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">Mining.com (RSS)</span> | 일시: Mon, 07 Dec 2026 10:04:00 +0000</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">Misur could take full ownership of Lacsha, leaving the Canadian explorer with a permanent production royalty....</div>
+                </li>
+                <li style="margin-bottom: 12px;">
+                    <a href="https://www.mining.com/glencore-trims-copper-outlook-but-eyes-output-rebound/" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">Glencore trims copper outlook but eyes output rebound in 2027 ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">Mining.com (RSS)</span> | 일시: Mon, 07 Dec 2026 08:38:00 +0000</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">The Swiss miner targets annual production of 1.6 million tonnes by 2035 as talks over a $9-billion Congo deal drag on....</div>
+                </li>
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxPd1k5bnFJcEYwZFZnSEFhSm9qZloxS0RaMkVFb1hUamhfZHE4U3hJSWZXbUR1OXMxUjF1ZHU3bXBiVVBja0RhcGtTQnBBWGRDSVRYMXNrbnZBTXJVWkFlcHJfejhEWWIxQ2lTUnFJZE9rWTNzWV9tRjdXYW5YVVBBT3RucFh5YjBxTW9PYVhkNnBOY0FxUjVYZ2c4enpVekp4dFRVOWlvN0NBYWM3RWlaV3d5ejlob19uMlE?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">Copper Price Forecast: AI Fears Cap Gains Despite Tight China Supply - FXEmpire ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">FXEmpire (검색 수집)</span> | 일시: Tue, 08 Dec 2026 08:09:35 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">Copper Price Forecast: AI Fears Cap Gains Despite Tight China Supply FXEmpire...</div>
+                </li>
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKLXp4Z1NkR2hWZ0t5TzdQNjJoZ1VmUmNCQlRrTXdWT0N0WEZKa3BHNm9pR0wyZ0YzaXQxTnlMd0p3T3hlZjhZV015NGhsbnBBaDdRZUx1YlZSOTg?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">Pakistan accuses India's spy agency of masterminding copper mine attack - BBC ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">BBC (검색 수집)</span> | 일시: Mon, 07 Dec 2026 11:11:22 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">Pakistan accuses India's spy agency of masterminding copper mine attack BBC...</div>
+                </li>
+                </ul>
+            </div>
+
+            <!-- Gemma 4 분석 -->
+            <div style="margin-top: 20px; background: #f8fafc; border-left: 4px solid #3b82f6; padding: 16px; border-radius: 0 8px 8px 0;">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+                    <h3 style="font-size: 16px; color: #1e3a8a; margin: 0;">🔍 시장 분석 및 향후 여파 코멘트 (Gemma 4)</h3>
+                    <button onclick="copySectionText('metal-1-analysis')" style="padding: 4px 10px; font-size: 12px; background: #3b82f6; color: white; border: none; border-radius: 4px; cursor: pointer;">📋 분석 텍스트 복사</button>
+                </div>
+                <div id="metal-1-analysis">
+                    <p style="margin: 8px 0; line-height: 1.7; color: #374151;"><strong>1. 이슈 판정</strong>: 중요 이슈 발생 (대형 광산의 상업 생산 개시, 남미 대규모 M&A 및 글로벌 메이저 광산의 생산 가이드라인 하향 조정이 동시에 발생하며 글로벌 구리 수급 펀더멘털에 직접적 영향 미침)</p>
+<p style="margin: 8px 0; line-height: 1.7; color: #374151;"><strong>2. 핵심 내용 요약</strong>:</p>
+<ul style="margin: 8px 0 12px 0; padding-left: 22px; line-height: 1.7; color: #374151;">
+<li style='margin-bottom: 4px;'><strong>유럽 공급망 진입</strong>: 엘도라도 골드(Eldorado Gold)가 스쿠리에스(Skouries) 광산에서 생산한 구리 정광을 아루비스(Aurubis) 제련소로 첫 선적을 개시하며 유럽 내 정광 공급 다변화 시작.</li>
+<li style='margin-bottom: 4px;'><strong>남미 자산 거래</strong>: 라틴 메탈스(Latin Metals)가 페루 락샤(Lacsha) 구리 프로젝트에 대해 민수르(Minsur)와 4,260만 달러 규모의 지분·로열티 계약 체결.</li>
+<li style='margin-bottom: 4px;'><strong>공급 전망 조정</strong>: 글렌코어(Glencore)가 단기 구리 생산 전망치를 하향 조정한 반면, 2027년 반등 및 2035년 연간 160만 톤 생산 목표를 제시(콩고 90억 달러 규모 딜은 지연 중).</li>
+</ul>
+<p style="margin: 8px 0; line-height: 1.7; color: #374151;"><strong>3. 향후 시장 여파 및 전망 코멘트</strong>:</p>
+<ul style="margin: 8px 0 12px 0; padding-left: 22px; line-height: 1.7; color: #374151;">
+<li style='margin-bottom: 4px;'><strong>원자재 가격 및 글로벌 수급 여파</strong>:</li>
+<li style='margin-bottom: 4px;'><strong>단기 가격 지지 및 변동성 확대</strong>: 글렌코어의 단기 생산량 하향 조정은 최근 타이트한 글로벌 구리 정광(Concentrate) 수급과 맞물려 가격 하방을 지지하는 요인으로 작용합니다. 다만, 스쿠리에스 광산의 신규 선적 개시와 페루 프로젝트의 개발 진행 등 공급 측면의 해소 요인도 공존하므로 단기적으로는 수급 혼조세에 따른 가격 등락이 예상됩니다.</li>
+<li style='margin-bottom: 4px;'><strong>중장기 제련소(Smelter) 마진 압박 지속</strong>: 메이저 광산들의 단기 생산 차질과 아프리카(콩고) 등 주요 산지의 정치·계약 리스크 지연은 제련소들의 원료 확보 경쟁(TC/RC 하락 압력)을 심화시켜 제련 마진에 부담을 줄 수 있습니다. 중장기적으로는 2027년 이후 글렌코어를 비롯한 신규 물량이 본격 유입되어야 구조적 공급 부족이 완화될 것입니다.</li>
+</ul>
+<ul style="margin: 8px 0 12px 0; padding-left: 22px; line-height: 1.7; color: #374151;">
+<li style='margin-bottom: 4px;'><strong>자동차 부품 및 스크랩 유통 영향</strong>:</li>
+<li style='margin-bottom: 4px;'><strong>전선·하네스·배터리 등 부품 원가 압박 지속</strong>: 구리는 자동차용 배터리, 모터 권선, 하네스, 알터네이터 코일 등의 핵심 원자재입니다. 메이저 광산의 생산 차질과 타이트한 수급은 LME 구리 가격의 고점 경직성을 유지시켜, 완제품 및 애프터마켓(AM) 부품 제조 원가 상승 압력으로 작용합니다.</li>
+<li style='margin-bottom: 4px;'><strong>고철 및 비철(동 스크랩) 유통 단가 강세</strong>: 원자재(정광 및 전기동) 시장의 수급 불안은 대체재 성격이 강한 스크랩(신동, 파이프, 전선피 등 동 스크랩)의 수요를 자극합니다. 이에 따라 국내 고철·비철 유통 시장에서 구리 스크랩 매입 및 매매 단가는 높은 수준을 유지할 가능성이 큽니다.</li>
+<li style='margin-bottom: 4px;'><strong>재생·재활용 시장의 전략적 중요성 증대</strong>: 광산 공급망의 불확실성이 상존하고 제련소 원료 확보가 까다로워짐에 따라, 폐차(ELV) 해체 및 산업 현장에서 발생하는 고순도 동 스크랩의 회수·재활용 마진 확보 경쟁이 더욱 치열해질 것으로 전망됩니다. 실무적으로는 스크랩 재고 확보 단가 산정 시 글로벌 정광 시장의 수급 지표(TC/RC 추이 및 메이저 생산 가이드라인)를 면밀히 반영해야 합니다.</li>
+</ul>
+                </div>
+            </div>
+        </div>
+        <div id="metal-2" class="metal-card" style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 24px; margin-bottom: 28px; box-shadow: 0 2px 4px rgba(0,0,0,0.03);">
+            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #f3f4f6; padding-bottom: 12px; margin-bottom: 16px;">
+                <h2 style="margin: 0; font-size: 22px; color: #111827;">🏗️ 2. 철·철스크랩 <span style="font-size: 16px; color: #6b7280; font-weight: normal;">(Steel Scrap)</span></h2>
+                <span style="background: #e0f2fe; color: #0369a1; padding: 4px 10px; border-radius: 20px; font-size: 12px; font-weight: 600;">철·스크랩</span>
+            </div>
+
+            <!-- 단가 뱃지 -->
+            <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 18px;">
+                <div style="background: #f3f4f6; padding: 10px 14px; border-radius: 8px; flex: 1; min-width: 160px;">
+                    <div style="font-size: 12px; color: #6b7280;">국제 종가</div>
+                    <div style="font-size: 16px; font-weight: bold; color: #111827; margin-top: 2px;">$396.00 / T</div>
+                </div>
+                <div style="background: #eff6ff; padding: 10px 14px; border-radius: 8px; flex: 1; min-width: 180px; border: 1px solid #bfdbfe;">
+                    <div style="font-size: 12px; color: #1d4ed8; font-weight: 500;">원화 환산 시장가</div>
+                    <div style="font-size: 17px; font-weight: bold; color: #1e40af; margin-top: 2px;">524 원/kg</div>
+                </div>
+                <div style="background: #fffbeb; padding: 10px 14px; border-radius: 8px; flex: 1; min-width: 200px; border: 1px solid #fde68a;">
+                    <div style="font-size: 12px; color: #b45309; font-weight: 500;">♻️ 스크랩 매입 추정가 (70~80%)</div>
+                    <div style="font-size: 17px; font-weight: bold; color: #92400e; margin-top: 2px;">367 ~ 419 원/kg</div>
+                </div>
+            </div>
+
+            <!-- 차트 -->
+            
+            <div style="margin: 18px 0; text-align: center; background: #ffffff; padding: 14px; border-radius: 8px; border: 1px solid #e5e7eb;">
+                <div style="font-weight: 600; font-size: 14px; color: #4b5563; margin-bottom: 8px; text-align: left;">📈 Trading Economics 1년 종가 시세 차트</div>
+                <img src="./%5B%EC%B2%A0%C2%B7%EC%B2%A0%EC%8A%A4%ED%81%AC%EB%9E%A9%5D_1%EB%85%84_%EC%8B%9C%EC%84%B8%EC%B0%A8%ED%8A%B8_2026-12-08.png" alt="철·철스크랩 차트" style="max-width: 100%; height: auto; border-radius: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.08);">
+                <div style="font-size: 12px; color: #9ca3af; margin-top: 6px; text-align: right;"><a href="https://tradingeconomics.com/commodity/scrap-steel" target="_blank" style="color: #9ca3af;">Trading Economics 바로가기 ↗</a></div>
+            </div>
+
+            <!-- 뉴스 목록 -->
+            <div style="margin: 18px 0;">
+                <h3 style="font-size: 16px; color: #1f2937; margin-bottom: 10px;">📰 최근 주요 뉴스 요약 및 출처 (12건)</h3>
+                <ul style="padding-left: 20px; margin: 0;">
+                    
+                <li style="margin-bottom: 12px;">
+                    <a href="https://www.mining.com/rio-tinto-unveils-26-million-plus-environmental-strategy-for-pilbara/" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">Rio Tinto unveils $26 million-plus environmental strategy for Pilbara ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">Mining.com (RSS)</span> | 일시: Mon, 07 Dec 2026 15:13:38 +0000</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">After 60 years of mining in Western Australia’s iron ore heartland, the miner aims to protect and restore the environment over the mining lifecycle....</div>
+                </li>
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcGszSXJKQjY1OXBHY2JiQlJMNWpsS1BzajNmdXdtVlRvSFM0dktZN1RBc3FqNnJqcmlzc3hzMFRMWThaMHhlbFMzb191cEJzR2ZKUm10TU01N1BWMFpVUUJJUmtTajZuTHg1a2J0aFV0aFFqZUtTVHVTOWhtOE9PNDZIR2UxTl9kLVB0MWR4eDVfNVFGYmtHOXJuamtHSlFDcU9BN3hWREhGNFJDWGFKZW5SZTc3R0RiS3FfTk5ITVJJcVRrZDZqSWplaDk2MGhGSmdUY1RNX1Z5aFJEWFY1TFh6Vlc?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">Publication of Fastmarkets’ steel scrap No1 busheling, delivered mill Chicago assessment on Monday December 7, 2026 - Fastmarkets ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">Fastmarkets (검색 수집)</span> | 일시: Mon, 07 Dec 2026 22:25:58 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">Publication of Fastmarkets’ steel scrap No1 busheling, delivered mill Chicago assessment on Monday December 7, 2026 Fastmarkets...</div>
+                </li>
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMi8wFBVV95cUxQYjl0NWd0dFMyNTVBZ1dfMHNnUzFnc3hjVHNkX0ptaFRRVFNhVElUNEF0YWdodi1ldVloTjlCVl9YallrSlowX2ZTa29xOXd0aXZQTTFpZEY5ZzdIWGF3NUhhWmZXclVKUlF1SElIcjVxVk5IUzJRNkN2R0I3US1wcW5RTHQzNWNHMWdSUndDZVJBZGtlNXNDUDZwTHRxNUVGbE1ESHRPSDByc0FfNTVpb1JwSTZreVRNNHRIdGZVZFJHX1NTWmQ1TDg0Z0Z6akZoMTAweFJHWlpCRENRWjJsTk9xLUdFZHN2My1EbmQ3RVJRV3M?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">CRONIMET, Swiss Steel Group and Horn & Co. to establish joint venture for alloy steel scrap procurement - SteelOrbis ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">SteelOrbis (검색 수집)</span> | 일시: Tue, 08 Dec 2026 06:42:53 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">CRONIMET, Swiss Steel Group and Horn & Co. to establish joint venture for alloy steel scrap procurement SteelOrbis...</div>
+                </li>
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMigwJBVV95cUxNRzJBVktVTGJWcHpvcXpfUUJLM2FXdUFJeGtza2N3VWF5bGt2Rks1bzRLcWlOYUFDTTFsbnVHRHdzUEJzWEdFUkY4YWFNdEJxNzVaSFo5UXFvUjQwcXZ5ZUpmT095dGJrZE1wODNRTGpkM191Y0t4dmVycE9BWXU0QXI1THhCZ1FScEpweXloMUFlclQ4YURBUm5xNUZaYlQxOHl3Q2FjeGpEQkJnQUU0eDlRQnhOWF9PR3FnWDAzTE5GM0MwcHRfTjd5THZfUWVRaXJqbDQ3MllNcFRGa1ZBdlBDdzBYUnYtbmlRWnlQUmhlZW5DRWFLMkRCRkprRlRzTGRB?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">Iron ore nears US$90 as weakening Chinese steel demand and rising supplies threaten Australian exports - Proactive financial news ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">Proactive financial news (검색 수집)</span> | 일시: Tue, 08 Dec 2026 01:00:00 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">Iron ore nears US$90 as weakening Chinese steel demand and rising supplies threaten Australian exports Proactive financial news...</div>
+                </li>
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxNclZ3WkdLTXNmbGxlUmRzNDVQSWdtY29sSlBocU5WWDlCV0EyanYza1dxaTlGcmlkaHBJa1dCNTFpa0FFMENSblJNM3RzZUxZRzJ5UHI2VkJiUkNNTkUzTVQ1aTFtdTVwS0l2MWk4VHVqOFZwY1NQY2YyOHJaZ3RPQ1JXdVZWbUdDVFJDcWk2MHpUUnlzVHg3UzFTU3lNSFpGSVQ5RjF3?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">US ferrous scrap tags up slightly in December, sources say - Steel Market Update ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">Steel Market Update (검색 수집)</span> | 일시: Mon, 07 Dec 2026 20:20:04 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">US ferrous scrap tags up slightly in December, sources say Steel Market Update...</div>
+                </li>
+                </ul>
+            </div>
+
+            <!-- Gemma 4 분석 -->
+            <div style="margin-top: 20px; background: #f8fafc; border-left: 4px solid #3b82f6; padding: 16px; border-radius: 0 8px 8px 0;">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+                    <h3 style="font-size: 16px; color: #1e3a8a; margin: 0;">🔍 시장 분석 및 향후 여파 코멘트 (Gemma 4)</h3>
+                    <button onclick="copySectionText('metal-2-analysis')" style="padding: 4px 10px; font-size: 12px; background: #3b82f6; color: white; border: none; border-radius: 4px; cursor: pointer;">📋 분석 텍스트 복사</button>
+                </div>
+                <div id="metal-2-analysis">
+                    <p style="margin: 8px 0; line-height: 1.7; color: #374151;"><strong>1. 이슈 판정</strong>: 중요 이슈 발생 (글로벌 철강·철스크랩 시장의 친환경 공급망 재편 및 합금강 스크랩 유통 구조 변화가 가시화됨에 따라 실무적 모니터링이 필요한 시점입니다.)</p>
+<p style="margin: 8px 0; line-height: 1.7; color: #374151;"><strong>2. 핵심 내용 요약</strong>:</p>
+<ul style="margin: 8px 0 12px 0; padding-left: 22px; line-height: 1.7; color: #374151;">
+<li style='margin-bottom: 4px;'><strong>리오틴토(Rio Tinto), 필바라 철광석 환경 전략 발표</strong>: 서호주 필바라 지역에서 60년간 이어온 철광석 채굴 과정에 2,600만 달러 이상을 투입하여 채굴 수명 주기 전반에 걸친 환경 보호 및 복원 추진.</li>
+<li style='margin-bottom: 4px;'><strong>주요 지역 철스크랩 가격 벤치마크 및 유통 동향 지속</strong>: 미국 시카고 지역의 1급 부셸링(Busheling) 등 주요 철스크랩 품목의 밀 델리버드(Delivered mill) 기준 가격 평가가 안정적으로 유지·공표되며 북미 고철 시장의 가격 지표 형성.</li>
+<li style='margin-bottom: 4px;'><strong>유럽 합금강 스크랩 조인트벤처(JV) 설립</strong>: 크로니메트(CRONIMET), 스위스 스틸 그룹(Swiss Steel Group), 혼앤코(Horn & Co.) 등 3개사가 합금강 스크랩 조달을 위한 합작법인 설립 추진.</li>
+</ul>
+<p style="margin: 8px 0; line-height: 1.7; color: #374151;"><strong>3. 향후 시장 여파 및 전망 코멘트</strong>:</p>
+<ul style="margin: 8px 0 12px 0; padding-left: 22px; line-height: 1.7; color: #374151;">
+<li style='margin-bottom: 4px;'><strong>원자재 가격 및 글로벌 수급 여파</strong>:</li>
+<li style='margin-bottom: 4px;'>단기적으로 리오틴토의 환경 비용 투자는 채굴 원가 상승 압력으로 작용할 수 있으나, 글로벌 광산어업의 ESG 규제 준수 기조를 강화하는 요인이 됩니다.</li>
+<li style='margin-bottom: 4px;'>유럽의 합금강 스크랩 조달 JV 설립은 고품질 스크랩에 대한 대형사들의 확보 경쟁이 본격화되었음을 의미하며, 특수강 및 합금강 원료의 수급 안정화와 함께 가격 변동성을 자극할 수 있습니다. 북미 부셸링 스크랩 가격은 전기로(EAF) 제강사들의 가동률과 연동되어 글로벌 고철 가격의 기준점 역할을 견조하게 수행할 전망입니다.</li>
+<li style='margin-bottom: 4px;'><strong>자동차 부품 및 스크랩 유통 영향</strong>:</li>
+<li style='margin-bottom: 4px;'>친환경 및 저탄소 철강 생산이 글로벌 표준으로 자리 잡으면서, 자동차 제조사들의 저탄소 철판 및 재생 원자재(스크랩) 사용 비율 확대 요구가 더욱 거세질 것입니다.</li>
+<li style='margin-bottom: 4px;'>국내 고철 및 비철 유통 시장에서도 고품질 자원(프리미엄 부셸링, 합금강 등)과 일반 등급 간의 가격 차별화(Quality Spread)가 심화될 가능성이 큽니다.</li>
+<li style='margin-bottom: 4px;'>폐차업 및 스크랩 유통 업계는 향후 완성차 부품(차체, 섀시 등) 해체 시 철강 스크랩의 성분별(합금강·탄소강) 분류 및 친환경 이력 관리의 중요성이 한층 높아질 것으로 예상되며, 이는 향후 재생 원료 납품 단가 협상력에 직결될 것입니다.</li>
+</ul>
+                </div>
+            </div>
+        </div>
+        <div id="metal-3" class="metal-card" style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 24px; margin-bottom: 28px; box-shadow: 0 2px 4px rgba(0,0,0,0.03);">
+            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #f3f4f6; padding-bottom: 12px; margin-bottom: 16px;">
+                <h2 style="margin: 0; font-size: 22px; color: #111827;">🥫 3. 알루미늄 <span style="font-size: 16px; color: #6b7280; font-weight: normal;">(Aluminum)</span></h2>
+                <span style="background: #e0f2fe; color: #0369a1; padding: 4px 10px; border-radius: 20px; font-size: 12px; font-weight: 600;">비철금속</span>
+            </div>
+
+            <!-- 단가 뱃지 -->
+            <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 18px;">
+                <div style="background: #f3f4f6; padding: 10px 14px; border-radius: 8px; flex: 1; min-width: 160px;">
+                    <div style="font-size: 12px; color: #6b7280;">국제 종가</div>
+                    <div style="font-size: 16px; font-weight: bold; color: #111827; margin-top: 2px;">$2,817.43 / T</div>
+                </div>
+                <div style="background: #eff6ff; padding: 10px 14px; border-radius: 8px; flex: 1; min-width: 180px; border: 1px solid #bfdbfe;">
+                    <div style="font-size: 12px; color: #1d4ed8; font-weight: 500;">원화 환산 시장가</div>
+                    <div style="font-size: 17px; font-weight: bold; color: #1e40af; margin-top: 2px;">3,729 원/kg</div>
+                </div>
+                <div style="background: #fffbeb; padding: 10px 14px; border-radius: 8px; flex: 1; min-width: 200px; border: 1px solid #fde68a;">
+                    <div style="font-size: 12px; color: #b45309; font-weight: 500;">♻️ 스크랩 매입 추정가 (70~80%)</div>
+                    <div style="font-size: 17px; font-weight: bold; color: #92400e; margin-top: 2px;">2,610 ~ 2,983 원/kg</div>
+                </div>
+            </div>
+
+            <!-- 차트 -->
+            
+            <div style="margin: 18px 0; text-align: center; background: #ffffff; padding: 14px; border-radius: 8px; border: 1px solid #e5e7eb;">
+                <div style="font-weight: 600; font-size: 14px; color: #4b5563; margin-bottom: 8px; text-align: left;">📈 Trading Economics 1년 종가 시세 차트</div>
+                <img src="./%5B%EC%95%8C%EB%A3%A8%EB%AF%B8%EB%8A%84%5D_1%EB%85%84_%EC%8B%9C%EC%84%B8%EC%B0%A8%ED%8A%B8_2026-12-08.png" alt="알루미늄 차트" style="max-width: 100%; height: auto; border-radius: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.08);">
+                <div style="font-size: 12px; color: #9ca3af; margin-top: 6px; text-align: right;"><a href="https://tradingeconomics.com/commodity/aluminum" target="_blank" style="color: #9ca3af;">Trading Economics 바로가기 ↗</a></div>
+            </div>
+
+            <!-- 뉴스 목록 -->
+            <div style="margin: 18px 0;">
+                <h3 style="font-size: 16px; color: #1f2937; margin-bottom: 10px;">📰 최근 주요 뉴스 요약 및 출처 (92건)</h3>
+                <ul style="padding-left: 20px; margin: 0;">
+                    
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQW03YWdadXhTakl2T2JPWGJMV05DbE9FQUZRcVVMRUpFc2JkTi1rRFpNRWxxd3hHTmZnYnJ5ZlYtTmtvWml0V1UyVlhzT24yMW92b2xwdTZNeXNYOVlxNkFNc3FVblNyRUM1bHktNDBvTXZqOHljWU1wLVBSTWR1LVFMT0JGMWhURzBBaDlYNmRuZFAtSnR3enlTYjZMWFhfR2Nwalk4RXo?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">Guinea Reviews $20 Billion China Loans-for-Bauxite Deal - Bloomberg.com ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">Bloomberg.com (검색 수집)</span> | 일시: Mon, 07 Dec 2026 17:23:07 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">Guinea Reviews $20 Billion China Loans-for-Bauxite Deal Bloomberg.com...</div>
+                </li>
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxQUDlNUmgySmpKSzVMSUMzZ200VEUtSXJfNF9jenM3bmVaMG5xZmtsVTJ4aFpEb09yWDFQSzEwWkNWbDRQQUdzQ0k5LVB1a3VPaGN5LUtHcUFqRzAwa0V3VW82dkFoOHFkMjl4U2RFeEE4MTFGTmdYOWhzaVdfdE91WDkyQ2s2MGFSS2RJTVVfMVdVUmVLSFBPb1dtTFc1d0kzSjBxT2VjSWVQdVNQ?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">$175 million aluminum facility breaks ground in Titus County, expected to create 130 jobs - cbs19.tv ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">cbs19.tv (검색 수집)</span> | 일시: Tue, 08 Dec 2026 00:16:34 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">$175 million aluminum facility breaks ground in Titus County, expected to create 130 jobs cbs19.tv...</div>
+                </li>
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxQOVhuNkFQbFJFZkZxZlZhdENXVVhvQjZOZjlQQUwtaUNHUkhpWkdDN21hWHlGV2ZjNXZHZGZWc2FtR2sydW5yd3h5VkxhTy1PN3JLbzNRejAyYkJpNzBaRXpMa00wV2NJdVJCdkpvRm9pS3pxM3FQYnFiYmk4RHlNM2Qtb2Nza2s3ZTJQVEU3Y2dpNm5vdk9WZjdySXV4akpCVDlfWUdRUWdrOVRSc1BNaTRPYnJ1dEk?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">Bauxite shipment of 40.5kt among major cargo arrivals scheduled at Lagos ports - AL Circle ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">AL Circle (검색 수집)</span> | 일시: Tue, 08 Dec 2026 07:00:00 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">Bauxite shipment of 40.5kt among major cargo arrivals scheduled at Lagos ports AL Circle...</div>
+                </li>
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxPLVYyV2dRZHB6U1ZGc2stVTRzRWdNLUV6UG1zVkY1a3ZUcnVOMTQ0ZXRQU0ZpdE9nOUxfakU2a0NDYWRhMC1kS29TTkpJY2xxaHJoSWxISExNQ0ppY05RaFBMeDFYckRjMWY0ZE9fMUhGX0h5bXhBZ0RzOUFLX1N5RVdrVEQ5bnZMemRGT2h5U3F6bEZmdHMyWVZpYkJOZXVDU3oxU0o0WlFSRGowelozV3Zn?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">Aluminum Pan Packaging Innovation Cuts Labor 50% - Packaging World ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">Packaging World (검색 수집)</span> | 일시: Mon, 07 Dec 2026 17:12:54 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">Aluminum Pan Packaging Innovation Cuts Labor 50% Packaging World...</div>
+                </li>
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZUJfaU0zR0k2bkdWakpYTHh6ZDRFVU0xc0t2Y1NrWVAzaUdQYndFN1RDUlg2SWdnbHU2bl9Ea1VHZXRDekNqdlFRRnFDWFhBcUNZTDJ5NlIwM2p6R1hmLTJiWmktRHpvWVJLUmhuUGo2S1phZGpXTGEweTlzcFF4ZGpVVnBYUGpHVGtnMGtTTi0xSDZIU2tTMXo5WlhSQnNkbnlfLUY1NjEzSHlwR1pRQ0JpZ1pPYjNTVEpfUmo5dkJYaDdjMU9HZ3pvdmJMNzFiTnVMbklKTkM1NDExcnFueXl4dXBIWkYxZ1c2dw?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">China's Aluminum Exports Surge 16.7% in Jan-Nov 2026, Reaching 6.524 Million Tonnes - Shanghai Metals Market ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">Shanghai Metals Market (검색 수집)</span> | 일시: Tue, 08 Dec 2026 07:46:00 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">China's Aluminum Exports Surge 16.7% in Jan-Nov 2026, Reaching 6.524 Million Tonnes Shanghai Metals Market...</div>
+                </li>
+                </ul>
+            </div>
+
+            <!-- Gemma 4 분석 -->
+            <div style="margin-top: 20px; background: #f8fafc; border-left: 4px solid #3b82f6; padding: 16px; border-radius: 0 8px 8px 0;">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+                    <h3 style="font-size: 16px; color: #1e3a8a; margin: 0;">🔍 시장 분석 및 향후 여파 코멘트 (Gemma 4)</h3>
+                    <button onclick="copySectionText('metal-3-analysis')" style="padding: 4px 10px; font-size: 12px; background: #3b82f6; color: white; border: none; border-radius: 4px; cursor: pointer;">📋 분석 텍스트 복사</button>
+                </div>
+                <div id="metal-3-analysis">
+                    <p style="margin: 8px 0; line-height: 1.7; color: #374151;"><strong>1. 이슈 판정</strong>: 중요 이슈 발생 (기니의 보사이트 차관 계약 재협상 및 미국의 대규모 알루미늄 신규 시설 착공 등 공급망 변동성과 인프라 투자가 동시에 진행되며 원자재 시장 전반의 구조적 변화가 감지됨)</p>
+<p style="margin: 8px 0; line-height: 1.7; color: #374151;"><strong>2. 핵심 내용 요약</strong>:</p>
+<ul style="margin: 8px 0 12px 0; padding-left: 22px; line-height: 1.7; color: #374151;">
+<li style='margin-bottom: 4px;'><strong>기니, 중국과의 200억 달러 규모 '보사이트-차관' 계약 재검토</strong>: 세계 최대 보사이트 수출국인 기니가 중국과의 대규모 자원 연계 인프라 계약을 재검토하며 글로벌 알루미늄 원료(보사이트/알루미나) 공급망에 불확실성 증대.</li>
+<li style='margin-bottom: 4px;'><strong>미국 티투스 카운티, 1억 7,500만 달러 규모 알루미늄 시설 착공</strong>: 미국 내 알루미늄 생산 및 가공 인프라 확장을 위한 신규 시설이 첫 삽을 뜨며 향후 북미 지역 수급 구조에 영향 예고.</li>
+<li style='margin-bottom: 4px;'><strong>라고스 항구 보사이트 선적(40.5kt) 입항 예정</strong>: 아프리카 지역을 중심으로 한 주요 보사이트 물류 이동이 차질 없이 진행되며 글로벌 제련용 원료 수급은 일정 수준 유지.</li>
+</ul>
+<p style="margin: 8px 0; line-height: 1.7; color: #374151;"><strong>3. 향후 시장 여파 및 전망 코멘트</strong>:</p>
+<ul style="margin: 8px 0 12px 0; padding-left: 22px; line-height: 1.7; color: #374151;">
+<li style='margin-bottom: 4px;'><strong>원자재 가격 및 글로벌 수급 여파</strong>:</li>
+<li style='margin-bottom: 4px;'>단기적으로는 기니의 계약 재검토 이슈가 보사이트 및 알루미나 현물 시장의 심리적 불안감을 자극하여 가격 변동성을 확대할 수 있음. 기니는 중국 알루미늄 산업의 핵심 원료 공급원인 만큼, 정치·외교적 협상 결과에 따라 원료 수급 차질 우려가 상존함.</li>
+<li style='margin-bottom: 4px;'>중기적으로는 미국 내 신규 알루미늄 시설 착공 등 각국의 자국 내 공급망 강화 및 투자가 이어지면서, 단순 원광 중심에서 가공·제련 단계로의 글로벌 밸류체인 재편이 가속화될 전망임.</li>
+<li style='margin-bottom: 4px;'><strong>자동차 부품 및 스크랩 유통 영향</strong>:</li>
+<li style='margin-bottom: 4px;'>원자재(알루미나·1차 알루미늄) 시장의 불확실성은 알루미늄 휠, 엔진 블록, 차체 패널 등 원자재 비중이 높은 <strong>자동차 부품 제조 원가 상승 압력</strong>으로 직결될 수 있음.</li>
+<li style='margin-bottom: 4px;'>신재(Primary Aluminum) 가격 변동성이 커질 경우, 제련 비용 절감과 탄소 규제 대응 측면에서 <strong>알루미늄 스크랩(재생 알루미늄)의 수요와 유통 가치가 더욱 부각</strong>될 것임.</li>
+<li style='margin-bottom: 4px;'>국내 스크랩 유통 업계 및 재활용 시장의 경우, 글로벌 원자재 가격 추이에 발맞추어 고철·비철(특히 알루미늄 주물/전선 스크랩)의 매입·매매 단가 변동 폭이 확대될 수 있으므로, 재고 관리 및 출하 타이밍 조절에 실무적인 주의가 요구됨.</li>
+</ul>
+                </div>
+            </div>
+        </div>
+        <div id="metal-4" class="metal-card" style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 24px; margin-bottom: 28px; box-shadow: 0 2px 4px rgba(0,0,0,0.03);">
+            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #f3f4f6; padding-bottom: 12px; margin-bottom: 16px;">
+                <h2 style="margin: 0; font-size: 22px; color: #111827;">🛡️ 4. 아연 <span style="font-size: 16px; color: #6b7280; font-weight: normal;">(Zinc)</span></h2>
+                <span style="background: #e0f2fe; color: #0369a1; padding: 4px 10px; border-radius: 20px; font-size: 12px; font-weight: 600;">비철금속</span>
+            </div>
+
+            <!-- 단가 뱃지 -->
+            <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 18px;">
+                <div style="background: #f3f4f6; padding: 10px 14px; border-radius: 8px; flex: 1; min-width: 160px;">
+                    <div style="font-size: 12px; color: #6b7280;">국제 종가</div>
+                    <div style="font-size: 16px; font-weight: bold; color: #111827; margin-top: 2px;">$3,486.00 / T</div>
+                </div>
+                <div style="background: #eff6ff; padding: 10px 14px; border-radius: 8px; flex: 1; min-width: 180px; border: 1px solid #bfdbfe;">
+                    <div style="font-size: 12px; color: #1d4ed8; font-weight: 500;">원화 환산 시장가</div>
+                    <div style="font-size: 17px; font-weight: bold; color: #1e40af; margin-top: 2px;">4,614 원/kg</div>
+                </div>
+                <div style="background: #fffbeb; padding: 10px 14px; border-radius: 8px; flex: 1; min-width: 200px; border: 1px solid #fde68a;">
+                    <div style="font-size: 12px; color: #b45309; font-weight: 500;">♻️ 스크랩 매입 추정가 (70~80%)</div>
+                    <div style="font-size: 17px; font-weight: bold; color: #92400e; margin-top: 2px;">3,230 ~ 3,691 원/kg</div>
+                </div>
+            </div>
+
+            <!-- 차트 -->
+            
+            <div style="margin: 18px 0; text-align: center; background: #ffffff; padding: 14px; border-radius: 8px; border: 1px solid #e5e7eb;">
+                <div style="font-weight: 600; font-size: 14px; color: #4b5563; margin-bottom: 8px; text-align: left;">📈 Trading Economics 1년 종가 시세 차트</div>
+                <img src="./%5B%EC%95%84%EC%97%B0%5D_1%EB%85%84_%EC%8B%9C%EC%84%B8%EC%B0%A8%ED%8A%B8_2026-12-08.png" alt="아연 차트" style="max-width: 100%; height: auto; border-radius: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.08);">
+                <div style="font-size: 12px; color: #9ca3af; margin-top: 6px; text-align: right;"><a href="https://tradingeconomics.com/commodity/zinc" target="_blank" style="color: #9ca3af;">Trading Economics 바로가기 ↗</a></div>
+            </div>
+
+            <!-- 뉴스 목록 -->
+            <div style="margin: 18px 0;">
+                <h3 style="font-size: 16px; color: #1f2937; margin-bottom: 10px;">📰 최근 주요 뉴스 요약 및 출처 (60건)</h3>
+                <ul style="padding-left: 20px; margin: 0;">
+                    
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbXNfX0xEX2ZoeTNJNk9GR0YwcWZOT3U4bE1leVdiU1U1UVgteUFWWmZxT3h5RFNUUHlXVlZ5RFk0djM5bnEwcE1rcFdEd29hdFNBd1E0OWM2R2xVVzRvMWV4cXVMMlJSSDZvYURGNEc2djJmY0NKeDJyZkpGLUFhR3dhWldIbTVzSWdDd20tYTBwS1gzaDdsV3NSbmpnV01ZS3NFYWs1T1FVaVRjdFU4NUVVdWRkRU5VT0VFdm12bmJ1ZC1uYlFURVpzQlFRM2pfYkstNHpoQXRURHl5YVJvak1XYWZHZw?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">Tianjin Zinc: Futures Pull Back, Average Transactions [SMM Midday Commentary] - Shanghai Metals Market ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">Shanghai Metals Market (검색 수집)</span> | 일시: Tue, 08 Dec 2026 03:50:00 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">Tianjin Zinc: Futures Pull Back, Average Transactions [SMM Midday Commentary] Shanghai Metals Market...</div>
+                </li>
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxNMHdMZTBDTVoyNUF6cVJtNnZSaVRHckJTbXNvTTc3WldiaTFreERQaU9nZ1FaLVhEdXFnOGFnc3JXV2tBNVF6OXF2cGJhREhlUU94MkYtRmVURVVrOVJRMzdoMmE4MWJzTkpyMm8taEhPX3pPak1oN0l0N3FzNjMzbGZ30gGWAUFVX3lxTFBiLUY2cGgwUGlMWkJsMDRwbTVzR1BwLXRWeEJpRng1ZHhQT1o5UTFuTTlHN0tuMHFRZ3JSWTVaSnVBZTk5YVdvRmpuSEF1dV80YVoyekNaZ2pOazJCQ0lMUVdudDBhbmVtbVNVeFBCcVRPdDFmRWg4SklTSUpJczZRZmtqR2tVU2FmVEZpX1J1TkpwUVRFQQ?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">Korea Zinc expands critical mineral production at Onsan smelter - Chosunbiz ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">Chosunbiz (검색 수집)</span> | 일시: Tue, 08 Dec 2026 04:39:00 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">Korea Zinc expands critical mineral production at Onsan smelter Chosunbiz...</div>
+                </li>
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeTdGb3RwMzhLSVJsNkw1VlV0WTlGSTVxdzkya3hNVkZ4V1UwTEMzckFwNjBJWGZrdExVamlRSDZzTEtBMzNKUUhaa1VGQjBWajFsYmxYSzhQR1k2MjFhMjdob25URGRsdGhfRzYtSmhVb1YxQ3dIellhc01udksxZWpyN0U0YmloWmRqZG5wV2psUDRia25mRW9UNENwOWM1Q1dNMlJBOUcyb2YwLU5rUk9RY256YjNCck84SnY5QXd4M3lqLW56cA?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">Korea Zinc Extends KRW15 Billion RoboOne Investment Payment Deadline to 2028 - www.marketscreener.com ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">www.marketscreener.com (검색 수집)</span> | 일시: Tue, 08 Dec 2026 03:47:09 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">Korea Zinc Extends KRW15 Billion RoboOne Investment Payment Deadline to 2028 www.marketscreener.com...</div>
+                </li>
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxOVmJDWWttbm1XdU1VUkpmN2NaSzJ5NEVhTDB4QmxLRTA2a0RId3RtQmZoS2Z5LVpTd2lhODBBazZnbG91UGtHY1RiQk9jUVhwLVVrRS1ka3A1R1Q5ZWQ2bzk4NTBMRlBaY2dKb2wyQ1RVUldCQXRXc1VJWnE3bHpQLWZrcnltS3BwbmE5OEUzS1FPTk5mcWZ1Vjk3UXpsT2tQMGc?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">Korea Zinc Chairman Visits Onsan Smelter, Calls Minerals "Key Base for Economic Security" - Seoul Economic Daily ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">Seoul Economic Daily (검색 수집)</span> | 일시: Tue, 08 Dec 2026 06:08:34 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">Korea Zinc Chairman Visits Onsan Smelter, Calls Minerals "Key Base for Economic Security" Seoul Economic Daily...</div>
+                </li>
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV1l4T3JMNHpFV1dsT3RuSkYwSU9vZVR6WFNpUzU2a0ZfeHVBRWlBeElQUGR6RDhralBoUEJMZ1NSWXlYLUZfN2ZPR0VOUzA1ejQ4UnhtUUJMWlpZYnNqOG5BM1dFcGpkNm9ZcXg2aVZnRzlwNVF3Z2dpUTAzck8wMzZ2YkktTm9mdFhaOWU0OVpmaWdlczJjM3FIaXJLdml6dV9sTllGU1J0MGxZX0ZiQW00NHljSTV4?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">Jake Gyllenhaal and Dave Bautista Team Up for a Brutal Global Tournament in Road House 2 - Zinc 96.1 FM ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">Zinc 96.1 FM (검색 수집)</span> | 일시: Tue, 08 Dec 2026 07:01:55 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">Jake Gyllenhaal and Dave Bautista Team Up for a Brutal Global Tournament in Road House 2 Zinc 96.1 FM...</div>
+                </li>
+                </ul>
+            </div>
+
+            <!-- Gemma 4 분석 -->
+            <div style="margin-top: 20px; background: #f8fafc; border-left: 4px solid #3b82f6; padding: 16px; border-radius: 0 8px 8px 0;">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+                    <h3 style="font-size: 16px; color: #1e3a8a; margin: 0;">🔍 시장 분석 및 향후 여파 코멘트 (Gemma 4)</h3>
+                    <button onclick="copySectionText('metal-4-analysis')" style="padding: 4px 10px; font-size: 12px; background: #3b82f6; color: white; border: none; border-radius: 4px; cursor: pointer;">📋 분석 텍스트 복사</button>
+                </div>
+                <div id="metal-4-analysis">
+                    <p style="margin: 8px 0; line-height: 1.7; color: #374151;"><strong>1. 이슈 판정</strong>: 중요 이슈 발생 (고려아연의 핵심 광물 생산 확대 및 톈진 아연 선물 가격 조정 등 수급 및 공급망 변화 요인이 동시 발생함)</p>
+<p style="margin: 8px 0; line-height: 1.7; color: #374151;"><strong>2. 핵심 내용 요약</strong>:</p>
+<ul style="margin: 8px 0 12px 0; padding-left: 22px; line-height: 1.7; color: #374151;">
+<li style='margin-bottom: 4px;'>중국 톈진(Tianjin) 지역 아연 선물 가격이 소폭 조정을 받으며 평균적인 거래 흐름을 기록 (SMM 시황)</li>
+<li style='margin-bottom: 4px;'>고려아연(Korea Zinc)이 온산제련소를 중심으로 핵심 광물 생산 능력을 확장하는 투자 및 사업 재편 추진</li>
+<li style='margin-bottom: 4px;'>고려아연의 로보원(RoboOne) 관련 150억 원 규모 투자금 납입 기한이 2028년으로 연기됨</li>
+</ul>
+<p style="margin: 8px 0; line-height: 1.7; color: #374151;"><strong>3. 향후 시장 여파 및 전망 코멘트</strong>:</p>
+<ul style="margin: 8px 0 12px 0; padding-left: 22px; line-height: 1.7; color: #374151;">
+<li style='margin-bottom: 4px;'><strong>원자재 가격 및 글로벌 수급 여파</strong>:</li>
+</ul>
+<p style="margin: 8px 0; line-height: 1.7; color: #374151;">중국 아연 선물의 가격 조정은 단기적으로 실수요자들의 관망세를 유발하며 현물 시장의 변동성을 제한하고 있습니다. 그러나 고려아연의 온산제련소 핵심 광물 생산 확대는 글로벌 공급망 재편 및 친환경 에너지 전환에 대응하는 전략적 움직임으로, 중장기적으로 국내외 아연 및 부산물(황산, 인듐 등)의 포트폴리오 다변화와 공급 안정성에 긍정적 영향을 미칠 것입니다.</p>
+<ul style="margin: 8px 0 12px 0; padding-left: 22px; line-height: 1.7; color: #374151;">
+<li style='margin-bottom: 4px;'><strong>자동차 부품 및 스크랩 유통 영향</strong>:</li>
+</ul>
+<p style="margin: 8px 0; line-height: 1.7; color: #374151;">제련소의 원료 수급 및 정련·제련 다각화는 비철금속(아연도금강판용 아연, 다이캐스팅용 합금 등)의 품질 및 가격 안정성으로 직결됩니다. 이는 자동차 차체 및 도금 부품 제조 원가에 간접적 영향을 주며, 아연도금 스크랩을 포함한 비철 스크랩 유통 시장에서 등급별 매입·매매 단가의 미세 조정을 불러올 수 있습니다. 또한 고려아연의 설비 고도화와 자원순환 사업 강화 기조는 장기적으로 폐배터리 및 전장 부품(얼터네이터 내 비철 회수 등)을 포함한 재생 원료 유통 시장의 전문화와 제도권 진입을 가속화할 것으로 전망됩니다.</p>
+                </div>
+            </div>
+        </div>
+        <div id="metal-5" class="metal-card" style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 24px; margin-bottom: 28px; box-shadow: 0 2px 4px rgba(0,0,0,0.03);">
+            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #f3f4f6; padding-bottom: 12px; margin-bottom: 16px;">
+                <h2 style="margin: 0; font-size: 22px; color: #111827;">🥫 5. 주석 <span style="font-size: 16px; color: #6b7280; font-weight: normal;">(Tin)</span></h2>
+                <span style="background: #e0f2fe; color: #0369a1; padding: 4px 10px; border-radius: 20px; font-size: 12px; font-weight: 600;">비철금속</span>
+            </div>
+
+            <!-- 단가 뱃지 -->
+            <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 18px;">
+                <div style="background: #f3f4f6; padding: 10px 14px; border-radius: 8px; flex: 1; min-width: 160px;">
+                    <div style="font-size: 12px; color: #6b7280;">국제 종가</div>
+                    <div style="font-size: 16px; font-weight: bold; color: #111827; margin-top: 2px;">$41,170.00 / T</div>
+                </div>
+                <div style="background: #eff6ff; padding: 10px 14px; border-radius: 8px; flex: 1; min-width: 180px; border: 1px solid #bfdbfe;">
+                    <div style="font-size: 12px; color: #1d4ed8; font-weight: 500;">원화 환산 시장가</div>
+                    <div style="font-size: 17px; font-weight: bold; color: #1e40af; margin-top: 2px;">54,493 원/kg</div>
+                </div>
+                <div style="background: #fffbeb; padding: 10px 14px; border-radius: 8px; flex: 1; min-width: 200px; border: 1px solid #fde68a;">
+                    <div style="font-size: 12px; color: #b45309; font-weight: 500;">♻️ 스크랩 매입 추정가 (70~80%)</div>
+                    <div style="font-size: 17px; font-weight: bold; color: #92400e; margin-top: 2px;">38,145 ~ 43,594 원/kg</div>
+                </div>
+            </div>
+
+            <!-- 차트 -->
+            
+            <div style="margin: 18px 0; text-align: center; background: #ffffff; padding: 14px; border-radius: 8px; border: 1px solid #e5e7eb;">
+                <div style="font-weight: 600; font-size: 14px; color: #4b5563; margin-bottom: 8px; text-align: left;">📈 Trading Economics 1년 종가 시세 차트</div>
+                <img src="./%5B%EC%A3%BC%EC%84%9D%5D_1%EB%85%84_%EC%8B%9C%EC%84%B8%EC%B0%A8%ED%8A%B8_2026-12-08.png" alt="주석 차트" style="max-width: 100%; height: auto; border-radius: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.08);">
+                <div style="font-size: 12px; color: #9ca3af; margin-top: 6px; text-align: right;"><a href="https://tradingeconomics.com/commodity/tin" target="_blank" style="color: #9ca3af;">Trading Economics 바로가기 ↗</a></div>
+            </div>
+
+            <!-- 뉴스 목록 -->
+            <div style="margin: 18px 0;">
+                <h3 style="font-size: 16px; color: #1f2937; margin-bottom: 10px;">📰 최근 주요 뉴스 요약 및 출처 (79건)</h3>
+                <ul style="padding-left: 20px; margin: 0;">
+                    
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaG9QLV9pZmtfOFNjSlpLZ0dQbWd0M25qSjJyVGhUdFE1Yl9yak5JNGlVQXlwZTNoRHNBR2ppakVETk55ZHFZaW5ZMTdqMjhtUm5MM1lLY1hwWGlFSDd2Mld5aDlHV0ZpSjJ3ZHphQ0haRE5ndHB6VWxzS2xXZkgtUFdVd3p6VU8yZ0ZWc2labkJnS3hobURvTDJuQXI3MkwzZlM5aEI3MnYtUzA3QlZPa2hsdlowaDNDdGlaWThqXzA1UlVXOFpCbkI3RXAwQTg1ck9QVEVFZnBnZE0?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">AD/CVD News: Chromium Trioxide, Flanges, Pipes and Tubes, Tin Mill Products - Sandler, Travis & Rosenberg, P.A. ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">Sandler, Travis & Rosenberg, P.A. (검색 수집)</span> | 일시: Mon, 07 Dec 2026 21:22:41 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">AD/CVD News: Chromium Trioxide, Flanges, Pipes and Tubes, Tin Mill Products Sandler, Travis & Rosenberg, P.A....</div>
+                </li>
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxPVHJNTmxhejhET3pTanBrQjJOTW1PRGplVFZzaGlvRFNnd0tTcGxpN0xFbFYyX1dTWGNYUVdpVnB5Y2c3MHlsOVBJSTN0aEZvdkJ1T1VMb01ZcVFOUjhVazVpVjZ1NzVGZXZSUHV4V1RMZkNrbWg1dzlMMlVpMWRxT1RDWlYtVWY5VUtDYkZpRjJ0S2M?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">1709 Tin Can Trl, Georgetown, TX 78628 - Realtor.com ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">Realtor.com (검색 수집)</span> | 일시: Mon, 07 Dec 2026 21:15:32 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">1709 Tin Can Trl, Georgetown, TX 78628 Realtor.com...</div>
+                </li>
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNXVPMi1uTUZJRmZDdFg4UGJxbmsxUjhpQUVsRS1XQkxKaDZwQzAtVEtVSm5OUW1JYl9zQndZUjdJZGkzcDF6WENWOE5ZRGRFUnFTX0JWcmloR2VtZzlzQUNKMUwwbHdXWEF0MXlEZ19BN29JSjJJdmQ4bDBLVEIwVUxQU19yR2hvM24zb0QtcEEyQ2JLYVp3U1JSS05mR2NYRGp1cDFtOGdRS1o4MFRJNzMxM2ZPZElBNjhzSlBrVUN6QlFQZFY2N1Vhd2t6N2FzTWVkeEFJeEFfaDg?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">Tin Castle Offers A Carefully Considered Outsider's View Of Traveller Culture | Irish Documentary Review - HeadStuff ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">HeadStuff (검색 수집)</span> | 일시: Mon, 07 Dec 2026 15:15:06 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">Tin Castle Offers A Carefully Considered Outsider's View Of Traveller Culture | Irish Documentary Review HeadStuff...</div>
+                </li>
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxNRVdVSFZNYms5bnhSX1F0SkxQd05kR0tZai14UVNreHZDQXV3MDAwd2hJakpBUnFHY0gtQkZ0clQxT05vd3VPZ2s2NGwyZ21qekxRM0NLbkRSbG5FV1VqTE9jaldhdkl1NWl2UDNqS1JtcURwVkg3ZXR2WHRoVV9IemNiSmdOXzZ0cnpwRHVTTkpxR1F0T3c?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">Ka Ying Rising dispels fitness fears with Monday morning Sha Tin gallop - Daily Racing Form ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">Daily Racing Form (검색 수집)</span> | 일시: Mon, 07 Dec 2026 14:06:13 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">Ka Ying Rising dispels fitness fears with Monday morning Sha Tin gallop Daily Racing Form...</div>
+                </li>
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMi8gJBVV95cUxPWC1hcEczR3Y5TFExcWFxcnNZSkRpb0Z4XzNLSVJ5WUJLTzlQU1NXVVo5TUJEQjVmNFNjOE5OVzZwWG5ielRuc0pQNkZQdE9LY3JKbFpQSkY2Vm9PRFlfSjFoZHRZbTlTTThMSnYwb2lCOVJnR3U1N3N3UkZTUnZSNzAwcXJwaVI3TUhJMHQxZVRjSVhyUDgtREdiMXZCci1WUXZ0ZzNKemNsMHpiZF9TUktJSTNSbFY0V3g3eVlsUTZxY2gtMHBnQWI2Z1JpRGlnZVZRUEdoZl9uRExEaVlJcUxYN2pGd1lPdU5aNFZTR3AtZ1ZoNGJZTUNtZi1PSkt6Rkt0YkRZWGEzY2RUQWxLYS1mYl9xT25RTzBwUEFGRGt3MkdTZ2lIN0lzeEtsUkZXOVdZUFZRY3VqR2laODFCSk1sc1dSUm51RldQbjE2dFJxUlc0dVY2M3AzMGNkLTB1aGV6ZDhrTEhZbVRoaE1iVi1B?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">US dollar and crude oil decline, LME copper, LME zinc, LME tin, and SHFE aluminum lead losses; LME and SHFE nickel, iron ore, and New York silver post the largest declines [Overnight Market] - Shanghai Metals Market ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">Shanghai Metals Market (검색 수집)</span> | 일시: Tue, 08 Dec 2026 00:36:00 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">US dollar and crude oil decline, LME copper, LME zinc, LME tin, and SHFE aluminum lead losses; LME and SHFE nickel, iron ore, and New York silver post the largest declines [Overnight Market] Shanghai Metals Market...</div>
+                </li>
+                </ul>
+            </div>
+
+            <!-- Gemma 4 분석 -->
+            <div style="margin-top: 20px; background: #f8fafc; border-left: 4px solid #3b82f6; padding: 16px; border-radius: 0 8px 8px 0;">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+                    <h3 style="font-size: 16px; color: #1e3a8a; margin: 0;">🔍 시장 분석 및 향후 여파 코멘트 (Gemma 4)</h3>
+                    <button onclick="copySectionText('metal-5-analysis')" style="padding: 4px 10px; font-size: 12px; background: #3b82f6; color: white; border: none; border-radius: 4px; cursor: pointer;">📋 분석 텍스트 복사</button>
+                </div>
+                <div id="metal-5-analysis">
+                    <p style="margin: 8px 0; line-height: 1.7; color: #374151;"><strong>1. 이슈 판정</strong>: 특이 이슈 없음 (수집된 뉴스들이 상업용 부동산 매매, 다큐멘터리 리뷰, 일반 법률 뉴스 등으로 구성되어 실질적인 주석(Tin) 원자재 시장의 수급 변화나 가격 변동을 유발할 만한 거시적·산업적 사건이 포함되어 있지 않음)</p>
+<p style="margin: 8px 0; line-height: 1.7; color: #374151;"><strong>2. 핵심 내용 요약</strong>:</p>
+<ul style="margin: 8px 0 12px 0; padding-left: 22px; line-height: 1.7; color: #374151;">
+<li style='margin-bottom: 4px;'>미국 무역 및 관세 관련 법률 플랫폼(Sandler, Travis & Rosenberg)에서 크롬산, 플랜지, 파이프류와 함께 주석 도금 강판(Tin Mill Products)에 대한 AD/CVD(반덤핑 및 상계관세) 관련 일반 법률 뉴스가 언급됨.</li>
+<li style='margin-bottom: 4px;'>텍사스 주 지오타운의 부동산 매물 정보 및 아일랜드 다큐멘터리 관련 문화 콘텐츠 기사가 수집됨.</li>
+</ul>
+<p style="margin: 8px 0; line-height: 1.7; color: #374151;"><strong>3. 향후 시장 여파 및 전망 코멘트</strong>:</p>
+<ul style="margin: 8px 0 12px 0; padding-left: 22px; line-height: 1.7; color: #374151;">
+<li style='margin-bottom: 4px;'><strong>원자재 가격 및 글로벌 수급 여파</strong>:</li>
+<li style='margin-bottom: 4px;'>본 기사군 내에서 주석(Tin) 현물 가격, 런던금속거래소(LME) 재고, 주요 제련소 가동률 등 실질적인 펀더멘털을 흔들 만한 유의미한 공급망 교란 요인은 확인되지 않음.</li>
+<li style='margin-bottom: 4px;'>따라서 글로벌 주석 가격 및 수급은 기존의 거시경제 지표, 반도체 및 전자 산업의 수요 회복세, 주요 주석 생산국(인도네시아, 미얀마 등)의 수출 허가 및 환경 규제 이슈 등에 연동되어 움직일 것으로 전망됨.</li>
+<li style='margin-bottom: 4px;'><strong>자동차 부품 및 스크랩 유통 영향</strong>:</li>
+<li style='margin-bottom: 4px;'>주석은 주로 자동차 전장 부품의 솔더(납땜) 및 표면 처리, 배터리 합금 등에 활용되며, 스크랩 시장에서는 비철금속 스크랩의 품질과 정련 마진에 영향을 미치는 부원료적 성격을 가짐.</li>
+<li style='margin-bottom: 4px;'>본 뉴스들은 주석 스크랩 유통량이나 국내 자동차 부품(알터네이터, 배터리, 휠, 차체 등) 및 고철·비철 유통 단가에 직접적인 파급 효과를 주지 않으며, 국내 스크랩 시장은 철스크랩 수급 동향 및 국내외 전방 산업(제철·제강)의 수요에 따라 보합세를 유지할 것으로 판단됨.</li>
+</ul>
+                </div>
+            </div>
+        </div>
+        <div id="metal-6" class="metal-card" style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 24px; margin-bottom: 28px; box-shadow: 0 2px 4px rgba(0,0,0,0.03);">
+            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #f3f4f6; padding-bottom: 12px; margin-bottom: 16px;">
+                <h2 style="margin: 0; font-size: 22px; color: #111827;">🔋 6. 납 <span style="font-size: 16px; color: #6b7280; font-weight: normal;">(Lead)</span></h2>
+                <span style="background: #e0f2fe; color: #0369a1; padding: 4px 10px; border-radius: 20px; font-size: 12px; font-weight: 600;">비철금속</span>
+            </div>
+
+            <!-- 단가 뱃지 -->
+            <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 18px;">
+                <div style="background: #f3f4f6; padding: 10px 14px; border-radius: 8px; flex: 1; min-width: 160px;">
+                    <div style="font-size: 12px; color: #6b7280;">국제 종가</div>
+                    <div style="font-size: 16px; font-weight: bold; color: #111827; margin-top: 2px;">$1,884.35 / T</div>
+                </div>
+                <div style="background: #eff6ff; padding: 10px 14px; border-radius: 8px; flex: 1; min-width: 180px; border: 1px solid #bfdbfe;">
+                    <div style="font-size: 12px; color: #1d4ed8; font-weight: 500;">원화 환산 시장가</div>
+                    <div style="font-size: 17px; font-weight: bold; color: #1e40af; margin-top: 2px;">2,494 원/kg</div>
+                </div>
+                <div style="background: #fffbeb; padding: 10px 14px; border-radius: 8px; flex: 1; min-width: 200px; border: 1px solid #fde68a;">
+                    <div style="font-size: 12px; color: #b45309; font-weight: 500;">♻️ 스크랩 매입 추정가 (70~80%)</div>
+                    <div style="font-size: 17px; font-weight: bold; color: #92400e; margin-top: 2px;">1,746 ~ 1,995 원/kg</div>
+                </div>
+            </div>
+
+            <!-- 차트 -->
+            
+            <div style="margin: 18px 0; text-align: center; background: #ffffff; padding: 14px; border-radius: 8px; border: 1px solid #e5e7eb;">
+                <div style="font-weight: 600; font-size: 14px; color: #4b5563; margin-bottom: 8px; text-align: left;">📈 Trading Economics 1년 종가 시세 차트</div>
+                <img src="./%5B%EB%82%A9%5D_1%EB%85%84_%EC%8B%9C%EC%84%B8%EC%B0%A8%ED%8A%B8_2026-12-08.png" alt="납 차트" style="max-width: 100%; height: auto; border-radius: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.08);">
+                <div style="font-size: 12px; color: #9ca3af; margin-top: 6px; text-align: right;"><a href="https://tradingeconomics.com/commodity/lead" target="_blank" style="color: #9ca3af;">Trading Economics 바로가기 ↗</a></div>
+            </div>
+
+            <!-- 뉴스 목록 -->
+            <div style="margin: 18px 0;">
+                <h3 style="font-size: 16px; color: #1f2937; margin-bottom: 10px;">📰 최근 주요 뉴스 요약 및 출처 (0건)</h3>
+                <ul style="padding-left: 20px; margin: 0;">
+                    <li style='color: #6b7280;'>최근 24~48시간 이내에 보도된 직접적인 특이 기사가 없습니다.</li>
+                </ul>
+            </div>
+
+            <!-- Gemma 4 분석 -->
+            <div style="margin-top: 20px; background: #f8fafc; border-left: 4px solid #3b82f6; padding: 16px; border-radius: 0 8px 8px 0;">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+                    <h3 style="font-size: 16px; color: #1e3a8a; margin: 0;">🔍 시장 분석 및 향후 여파 코멘트 (Gemma 4)</h3>
+                    <button onclick="copySectionText('metal-6-analysis')" style="padding: 4px 10px; font-size: 12px; background: #3b82f6; color: white; border: none; border-radius: 4px; cursor: pointer;">📋 분석 텍스트 복사</button>
+                </div>
+                <div id="metal-6-analysis">
+                    <p style="margin: 8px 0; line-height: 1.7; color: #374151;"><strong>1. 이슈 판정</strong>: <strong>[특이 이슈 없음]</strong></p>
+<ul style="margin: 8px 0 12px 0; padding-left: 22px; line-height: 1.7; color: #374151;">
+<li style='margin-bottom: 4px;'>최근 2일 동안 주요 시장 교란 요인이나 대형 이슈 기사가 없습니다.</li>
+<li style='margin-bottom: 4px;'><strong>향후 여파 코멘트</strong>: 현재 수급과 가격이 비교적 안정적인 보합 흐름을 유지하고 있어, 국내 자동차 부품 및 스크랩 유통 시장에서도 단기적인 가격 급변보다는 기존 재고 순환 위주의 안정적 흐름이 이어질 것으로 전망됩니다.</li>
+</ul>
+                </div>
+            </div>
+        </div>
+        <div id="metal-7" class="metal-card" style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 24px; margin-bottom: 28px; box-shadow: 0 2px 4px rgba(0,0,0,0.03);">
+            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #f3f4f6; padding-bottom: 12px; margin-bottom: 16px;">
+                <h2 style="margin: 0; font-size: 22px; color: #111827;">🥇 7. 금 <span style="font-size: 16px; color: #6b7280; font-weight: normal;">(Gold)</span></h2>
+                <span style="background: #e0f2fe; color: #0369a1; padding: 4px 10px; border-radius: 20px; font-size: 12px; font-weight: 600;">귀금속</span>
+            </div>
+
+            <!-- 단가 뱃지 -->
+            <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 18px;">
+                <div style="background: #f3f4f6; padding: 10px 14px; border-radius: 8px; flex: 1; min-width: 160px;">
+                    <div style="font-size: 12px; color: #6b7280;">국제 종가</div>
+                    <div style="font-size: 16px; font-weight: bold; color: #111827; margin-top: 2px;">$3,781.22 / oz</div>
+                </div>
+                <div style="background: #eff6ff; padding: 10px 14px; border-radius: 8px; flex: 1; min-width: 180px; border: 1px solid #bfdbfe;">
+                    <div style="font-size: 12px; color: #1d4ed8; font-weight: 500;">원화 환산 시장가</div>
+                    <div style="font-size: 17px; font-weight: bold; color: #1e40af; margin-top: 2px;">160,909 원/g</div>
+                </div>
+                <div style="background: #fffbeb; padding: 10px 14px; border-radius: 8px; flex: 1; min-width: 200px; border: 1px solid #fde68a;">
+                    <div style="font-size: 12px; color: #b45309; font-weight: 500;">♻️ 스크랩 매입 추정가 (70~80%)</div>
+                    <div style="font-size: 17px; font-weight: bold; color: #92400e; margin-top: 2px;">112,636 ~ 128,727 원/g</div>
+                </div>
+            </div>
+
+            <!-- 차트 -->
+            
+            <div style="margin: 18px 0; text-align: center; background: #ffffff; padding: 14px; border-radius: 8px; border: 1px solid #e5e7eb;">
+                <div style="font-weight: 600; font-size: 14px; color: #4b5563; margin-bottom: 8px; text-align: left;">📈 Trading Economics 1년 종가 시세 차트</div>
+                <img src="./%5B%EA%B8%88%5D_1%EB%85%84_%EC%8B%9C%EC%84%B8%EC%B0%A8%ED%8A%B8_2026-12-08.png" alt="금 차트" style="max-width: 100%; height: auto; border-radius: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.08);">
+                <div style="font-size: 12px; color: #9ca3af; margin-top: 6px; text-align: right;"><a href="https://tradingeconomics.com/commodity/gold" target="_blank" style="color: #9ca3af;">Trading Economics 바로가기 ↗</a></div>
+            </div>
+
+            <!-- 뉴스 목록 -->
+            <div style="margin: 18px 0;">
+                <h3 style="font-size: 16px; color: #1f2937; margin-bottom: 10px;">📰 최근 주요 뉴스 요약 및 출처 (101건)</h3>
+                <ul style="padding-left: 20px; margin: 0;">
+                    
+                <li style="margin-bottom: 12px;">
+                    <a href="https://www.mining.com/eldorado-gold-starts-copper-concentrate-shipments-from-skouries-mine-to-aurubis-smelter/" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">Eldorado Gold starts copper concentrate shipments from Skouries mine to Aurubis smelter ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">Mining.com (RSS)</span> | 일시: Mon, 07 Dec 2026 20:50:06 +0000</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">Commencement of shipments brings Skouries concentrate into the European processing market....</div>
+                </li>
+                <li style="margin-bottom: 12px;">
+                    <a href="https://www.mining.com/northern-star-resources-board-unanimously-rejects-gold-fields-takeover-bid/" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">Northern Star Resources board unanimously rejects Gold Fields takeover bid ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">Mining.com (RSS)</span> | 일시: Mon, 07 Dec 2026 19:08:14 +0000</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">Gold Fields last week bet on a sweeter takeover offer for Australia’s biggest gold miner to win over shareholders despite resistance from its board....</div>
+                </li>
+                <li style="margin-bottom: 12px;">
+                    <a href="https://www.mining.com/barricks-8b-south-america-gold-dream-faces-a-136m-final-chapter/" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">Barrick’s $8 billion gold dream faces a $136 million final chapter ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">Mining.com (RSS)</span> | 일시: Mon, 07 Dec 2026 13:33:00 +0000</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">Chilean authorities have backed an 11-year restoration programme focused on recovering natural water flows in the Andean region....</div>
+                </li>
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXoyVDMweDgyOVNVUzNvV3dlVDRFMFBIb2w1ZEZveWw3eTdidzBrSWJubHBtQWNZZVRaOFdhTEZ6M2k0al9DZWxQUkpRd09VMF9RZWZuVDk1M004Z3QyZnlaX1lhZ1ZMMk1DMGpMOFRmRXljLXNUTWx6WlpjcVQ5RjRzbjk3U0tFbHdvX0tnbWlmMW1DRGVJ?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">Gold subdued as markets await Fed decision - Reuters ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">Reuters (검색 수집)</span> | 일시: Tue, 08 Dec 2026 05:35:34 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">Gold subdued as markets await Fed decision Reuters...</div>
+                </li>
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxNbU1CQnVEcmdvTWdqNjlSSFc1WXZ0U1p6ZkhJTDdPSDJoZmpuRnVpNmxfUmhrbGItY1Q5YjBJRk41TlVYajhHQnVyOGl5RS1Nc0ItQjQtdnVLSDF5Mkl3MnBMTU1uREVpU2VOenFwZjVETWFIbDBvMmJEenpZRk1ERFNJOWhvM1hjV2hiczlBUGNLNnQ0MHhUSnlqaHlfSGhVQkFz?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">Gold Price Today on December 07, 2026 - USA Today ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">USA Today (검색 수집)</span> | 일시: Mon, 07 Dec 2026 21:04:00 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">Gold Price Today on December 07, 2026 USA Today...</div>
+                </li>
+                </ul>
+            </div>
+
+            <!-- Gemma 4 분석 -->
+            <div style="margin-top: 20px; background: #f8fafc; border-left: 4px solid #3b82f6; padding: 16px; border-radius: 0 8px 8px 0;">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+                    <h3 style="font-size: 16px; color: #1e3a8a; margin: 0;">🔍 시장 분석 및 향후 여파 코멘트 (Gemma 4)</h3>
+                    <button onclick="copySectionText('metal-7-analysis')" style="padding: 4px 10px; font-size: 12px; background: #3b82f6; color: white; border: none; border-radius: 4px; cursor: pointer;">📋 분석 텍스트 복사</button>
+                </div>
+                <div id="metal-7-analysis">
+                    <p style="margin: 8px 0; line-height: 1.7; color: #374151;"><strong>1. 이슈 판정</strong>: 중요 이슈 발생 (대형 광산기업 간 M&A 공방, 대규모 프로젝트의 환경 복구 비용 확정, 유럽 제련 시장의 구리/부산물 공급선 변화 등 금·원자재 시장 전반의 구조적 변동성 확대)</p>
+<p style="margin: 8px 0; line-height: 1.7; color: #374151;"><strong>2. 핵심 내용 요약</strong>:</p>
+<ul style="margin: 8px 0 12px 0; padding-left: 22px; line-height: 1.7; color: #374151;">
+<li style='margin-bottom: 4px;'>엘도라도 골드(Eldorado Gold), 스쿠리스(Skouries) 광산에서 생산된 동광(Copper concentrate)을 아우루비스(Aurubis) 제련소로 첫 선적 개시하며 유럽 가공 시장으로의 공급망 연결 완료 (단, 해당 광산은 금-구리 복합광산으로 금 수급과도 직결됨)</li>
+<li style='margin-bottom: 4px;'>노던 스타 리소스(Northern Star Resources) 이사회, 골드 필즈(Gold Fields)의 인수 제안을 만장일치로 거부하며 호주 금광 업계 내 대형 M&A 공방 지속</li>
+<li style='margin-bottom: 4px;'>배릭 골드(Barrick Gold), 칠레 안데스 산맥 지역에서 1억 3,600만 달러 규모의 11년 장기 수자원 복구 프로그램 확정으로 과거 대형 금광 개발 프로젝트의 최종 마무리 단계 진입</li>
+</ul>
+<p style="margin: 8px 0; line-height: 1.7; color: #374151;"><strong>3. 향후 시장 여파 및 전망 코멘트</strong>:</p>
+<ul style="margin: 8px 0 12px 0; padding-left: 22px; line-height: 1.7; color: #374151;">
+<li style='margin-bottom: 4px;'><strong>원자재 가격 및 글로벌 수급 여파</strong>:</li>
+<li style='margin-bottom: 4px;'>이번 스쿠리스 광산의 구리·금 복합 정광 선적은 유럽 제련소(아우루비스)의 원료 수급 안정화에 기여하며, 전 세계 정광 공급 부족(TC/RC 하락 압력)을 일부 완화하는 요인으로 작용할 것임.</li>
+<li style='margin-bottom: 4px;'>골드 필즈의 노던 스타 인수전 무산 및 배릭 골드의 거액 환경 복구 비용 발생은 글로벌 메이저 광산 기업들이 공격적인 매장량 확장(M&A)보다 환경 규제 대응 및 리스크 관리에 자본을 집중하게 만드는 계기가 됨. 이는 중장기적으로 신규 금·구리 광산 개발 지연을 초래하여 타이트한 글로벌 원자재 수급과 가격 지지력을 강화할 전망임.</li>
+</ul>
+<ul style="margin: 8px 0 12px 0; padding-left: 22px; line-height: 1.7; color: #374151;">
+<li style='margin-bottom: 4px;'><strong>자동차 부품 및 스크랩 유통 영향</strong>:</li>
+<li style='margin-bottom: 4px;'>자동차 촉매제(백금족 및 금·은 등 귀금속 함유) 및 전장 부품, 배터리, 휠, 알터네이터(구리 권선 사용) 등을 다루는 스크랩 및 비철 유통 업계는 글로벌 금·구리 등 기초·귀금속 가격의 변동성 확대에 민감하게 대응해야 함.</li>
+<li style='margin-bottom: 4px;'>특히 배릭 골드의 사례처럼 광산 개발 시 환경 규제 및 복구 비용이 급증하는 트렌드는 장기적으로 1차 제련·정련 원가 상승으로 이어져, 재생 원료(스크랩)의 경제적 가치를 더욱 높이는 요인이 됨.</li>
+<li style='margin-bottom: 4px;'>국내 고철 및 비철 유통 현장에서는 광산발 공급망 뉴스에 따른 국제 구리 및 귀금속 시세 등락을 주시하며, 폐차 부품(알터네이터 구리 스크랩, 폐촉매 등)의 매입·매매 단가 산정 시 변동성 위험(Hedging) 관리를 강화해야 함.</li>
+</ul>
+                </div>
+            </div>
+        </div>
+        <div id="metal-8" class="metal-card" style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 24px; margin-bottom: 28px; box-shadow: 0 2px 4px rgba(0,0,0,0.03);">
+            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #f3f4f6; padding-bottom: 12px; margin-bottom: 16px;">
+                <h2 style="margin: 0; font-size: 22px; color: #111827;">🥈 8. 은 <span style="font-size: 16px; color: #6b7280; font-weight: normal;">(Silver)</span></h2>
+                <span style="background: #e0f2fe; color: #0369a1; padding: 4px 10px; border-radius: 20px; font-size: 12px; font-weight: 600;">귀금속</span>
+            </div>
+
+            <!-- 단가 뱃지 -->
+            <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 18px;">
+                <div style="background: #f3f4f6; padding: 10px 14px; border-radius: 8px; flex: 1; min-width: 160px;">
+                    <div style="font-size: 12px; color: #6b7280;">국제 종가</div>
+                    <div style="font-size: 16px; font-weight: bold; color: #111827; margin-top: 2px;">$45.72 / oz</div>
+                </div>
+                <div style="background: #eff6ff; padding: 10px 14px; border-radius: 8px; flex: 1; min-width: 180px; border: 1px solid #bfdbfe;">
+                    <div style="font-size: 12px; color: #1d4ed8; font-weight: 500;">원화 환산 시장가</div>
+                    <div style="font-size: 17px; font-weight: bold; color: #1e40af; margin-top: 2px;">1,946 원/g</div>
+                </div>
+                <div style="background: #fffbeb; padding: 10px 14px; border-radius: 8px; flex: 1; min-width: 200px; border: 1px solid #fde68a;">
+                    <div style="font-size: 12px; color: #b45309; font-weight: 500;">♻️ 스크랩 매입 추정가 (70~80%)</div>
+                    <div style="font-size: 17px; font-weight: bold; color: #92400e; margin-top: 2px;">1,362 ~ 1,557 원/g</div>
+                </div>
+            </div>
+
+            <!-- 차트 -->
+            
+            <div style="margin: 18px 0; text-align: center; background: #ffffff; padding: 14px; border-radius: 8px; border: 1px solid #e5e7eb;">
+                <div style="font-weight: 600; font-size: 14px; color: #4b5563; margin-bottom: 8px; text-align: left;">📈 Trading Economics 1년 종가 시세 차트</div>
+                <img src="./%5B%EC%9D%80%5D_1%EB%85%84_%EC%8B%9C%EC%84%B8%EC%B0%A8%ED%8A%B8_2026-12-08.png" alt="은 차트" style="max-width: 100%; height: auto; border-radius: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.08);">
+                <div style="font-size: 12px; color: #9ca3af; margin-top: 6px; text-align: right;"><a href="https://tradingeconomics.com/commodity/silver" target="_blank" style="color: #9ca3af;">Trading Economics 바로가기 ↗</a></div>
+            </div>
+
+            <!-- 뉴스 목록 -->
+            <div style="margin: 18px 0;">
+                <h3 style="font-size: 16px; color: #1f2937; margin-bottom: 10px;">📰 최근 주요 뉴스 요약 및 출처 (89건)</h3>
+                <ul style="padding-left: 20px; margin: 0;">
+                    
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSDFYb20wak91aUlWdGxkTWVNSV9jRGFWWTFYQVVxeUxURXhwLWxrbHVlUUg2TXQxODFCbnRQSy1KTDJRRHdhd245ZXpsbmZ2X3R3WWxKN1RkY0FOOU5WbExBT0pJMEJPX0RzWjVMUjNBTmtYTUxRQTQ1VnFzM096U0Q0N2V2aTZTcFBMUmIzRW5IY3d0UG9CNlBoTHVpenk2ZkNVeXoxcmhiNGc?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">Silver Price Forecast: Rally Stalls Ahead of Fed Decision - FXEmpire ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">FXEmpire (검색 수집)</span> | 일시: Tue, 08 Dec 2026 05:05:00 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">Silver Price Forecast: Rally Stalls Ahead of Fed Decision FXEmpire...</div>
+                </li>
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxPYVE0aXZVdzhKS1R1RlNEYXBlRVRuN0JNMVpHVmFSVFVTWWVzX1RBc3ZRT0RYRG9MQzFZM2tZSUo5ak1hSlVrcHZmZE83VEs2YjBnckFhdXFtT1JMcUZZNWxrXzZ1bTF2WUcwT3dyNUVyUEVsQzRCM0ZjaUdNLXZMQUFtdTlYZzFfREFmSFEtblpBWGM3OU54SFJHV3BQSkE?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">AI Expansion Opens a Potential 340M-Ounce Silver Market by 2030 - Crux Investor ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">Crux Investor (검색 수집)</span> | 일시: Tue, 08 Dec 2026 07:42:31 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">AI Expansion Opens a Potential 340M-Ounce Silver Market by 2030 Crux Investor...</div>
+                </li>
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxOczRJWWxqYXNJak1mZGF2dzA2V1N5UDZWc1NvQU1YVE9vLTlYdE4zM1JESTdwLV84U0NJekg5Q3ptUDdzYXFjc245YUVCYWxmbXJxMXN6NmtOZFBNTUhVeDJ4XzNIOENVNHBPbmVneDFrVE13SmlNSy1KYmZuTEZKcmtaMkZ5TVJHRkdoZEtQMmI2ejJOU2JKaUZnaC1icWdHQnFmMWlEaGFKTnczS3VCbkhUX0Ruei13cHBJ?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">Silver Price Forecast: XAG/USD jumps to near $45.85 in countdown to Fed’s policy - FXStreet ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">FXStreet (검색 수집)</span> | 일시: Tue, 08 Dec 2026 07:24:17 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">Silver Price Forecast: XAG/USD jumps to near $45.85 in countdown to Fed’s policy FXStreet...</div>
+                </li>
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxQcFcxTUUyaXE0WFp5OXBkRVl1TGRGQ1NUZGFFVEJVWkFfdkFSUnE2WXFxbTRJQW5wbFpyaUpKa2ZGM0EzRENRSDRtMlhiQklFa2hpZ3JFeHpyVTVhYk8tdFVrX2h2ZnZHUEl3TEN1RjhTcUJfYXpkTnh6N3UxYlRMMk5YZjdfbzhva3FuRElWS0xwU1ZXdFZVakxQNFIwRHpsb2pNUnhB?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">Silver Price Today: Silver Falls 3.33% on December 07, 2026 - USA Today ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">USA Today (검색 수집)</span> | 일시: Mon, 07 Dec 2026 21:03:00 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">Silver Price Today: Silver Falls 3.33% on December 07, 2026 USA Today...</div>
+                </li>
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE9rU3Q4a1ZiazN6UEJGQ2ZCNGhUUmpxbEQ5MzkxWFNuWXIyRmNqR2lUQTdSdTVrSThvV21qejRYZ3FkQzBIWHFDUW5iR3Q5VG9SUU00RnhHSUI1VlJkNG05OEM4WkJQNTJEMDZFTmRXdw?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">Current price of silver as of Monday, Dec. 7, 2026 - Fortune ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">Fortune (검색 수집)</span> | 일시: Mon, 07 Dec 2026 19:23:06 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">Current price of silver as of Monday, Dec. 7, 2026 Fortune...</div>
+                </li>
+                </ul>
+            </div>
+
+            <!-- Gemma 4 분석 -->
+            <div style="margin-top: 20px; background: #f8fafc; border-left: 4px solid #3b82f6; padding: 16px; border-radius: 0 8px 8px 0;">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+                    <h3 style="font-size: 16px; color: #1e3a8a; margin: 0;">🔍 시장 분석 및 향후 여파 코멘트 (Gemma 4)</h3>
+                    <button onclick="copySectionText('metal-8-analysis')" style="padding: 4px 10px; font-size: 12px; background: #3b82f6; color: white; border: none; border-radius: 4px; cursor: pointer;">📋 분석 텍스트 복사</button>
+                </div>
+                <div id="metal-8-analysis">
+                    <p style="margin: 8px 0; line-height: 1.7; color: #374151;"><strong>1. 이슈 판정</strong>: 중요 이슈 발생 (미 연준의 통화정책 결정을 앞둔 가격 변동성 확대와 AI 인프라 확대로 인한 장기 구조적 수요 급증 요인이 동시에 작용하며 은 시장의 모멘텀이 극대화되고 있음)</p>
+<p style="margin: 8px 0; line-height: 1.7; color: #374151;"><strong>2. 핵심 내용 요약</strong>:</p>
+<ul style="margin: 8px 0 12px 0; padding-left: 22px; line-height: 1.7; color: #374151;">
+<li style='margin-bottom: 4px;'><strong>미 연준 정책 앞둔 가격 변동성</strong>: 연방준비제도(Fed)의 금리 결정을 앞두고 단기 랠리가 숨 고르기 장세를 보이는 한편, XAG/USD 환율 및 가격은 $45.85 부근까지 급등하며 높은 변동성을 나타내고 있음.</li>
+<li style='margin-bottom: 4px;'><strong>AI 인프라로 인한 구조적 수요 폭발</strong>: AI 기술 및 데이터센터 인프라 확장이 급증하면서, 2030년까지 은 시장에서 최대 3억 4,000만 온스 규모의 신규 잠재 수요처가 열릴 것으로 전망됨.</li>
+</ul>
+<p style="margin: 8px 0; line-height: 1.7; color: #374151;"><strong>3. 향후 시장 여파 및 전망 코멘트</strong>:</p>
+<ul style="margin: 8px 0 12px 0; padding-left: 22px; line-height: 1.7; color: #374151;">
+<li style='margin-bottom: 4px;'><strong>원자재 가격 및 글로벌 수급 여파</strong>:</li>
+<li style='margin-bottom: 4px;'><em>단기적 관점</em>: 미 연준의 금리 결정 및 달러화 움직임에 따라 온스당 $45~46 선을 전후로 한 투기적 수급과 차익실현 매물이 엇갈리며 단기 가격 변동성이 매우 극심할 것으로 예상됨.</li>
+<li style='margin-bottom: 4px;'><em>중장기적 관점</em>: AI·태양광 등 첨단 산업 중심의 구조적 소비 증가가 공급 부족을 심화시켜 하방 경직성을 강하게 지지할 것임. 광산 생산량 증대가 제한적인 상황에서 구조적인 타이트(Tight) 수급 국면이 이어질 가능성 큼.</li>
+<li style='margin-bottom: 4px;'><strong>자동차 부품 및 스크랩 유통 영향</strong>:</li>
+<li style='margin-bottom: 4px;'><em>부품 제조 원가 압박</em>: 은은 차량용 전장 부품, 센서, 커넥터, 배터리 관리 시스템(BMS), 반도체 패키징 등의 도금 및 접합 소재로 광범위하게 쓰이므로, 은값 급등은 전장 부품 및 반도체 관련 원가 상승 압력으로 직결됨.</li>
+<li style='margin-bottom: 4px;'><em>스크랩 및 재생 유통 시장</em>: 은 시세가 고공행진을 기록함에 따라 폐전장품, 폐배터리, 고순도 비철 스크랩 등에 포함된 귀금속(은) 회수의 경제성이 대폭 향상됨. 이에 따라 관련 비철 스크랩 회수 및 제련·재활용 업계의 매입·매매 단가 산정 시 귀금속 함량 평가의 중요성이 커지고 유통 마진 확보 경쟁이 치열해질 것임.</li>
+</ul>
+                </div>
+            </div>
+        </div>
+        <div id="metal-9" class="metal-card" style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 24px; margin-bottom: 28px; box-shadow: 0 2px 4px rgba(0,0,0,0.03);">
+            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #f3f4f6; padding-bottom: 12px; margin-bottom: 16px;">
+                <h2 style="margin: 0; font-size: 22px; color: #111827;">💍 9. 백금 <span style="font-size: 16px; color: #6b7280; font-weight: normal;">(Platinum)</span></h2>
+                <span style="background: #e0f2fe; color: #0369a1; padding: 4px 10px; border-radius: 20px; font-size: 12px; font-weight: 600;">PGM (백금족)</span>
+            </div>
+
+            <!-- 단가 뱃지 -->
+            <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 18px;">
+                <div style="background: #f3f4f6; padding: 10px 14px; border-radius: 8px; flex: 1; min-width: 160px;">
+                    <div style="font-size: 12px; color: #6b7280;">국제 종가</div>
+                    <div style="font-size: 16px; font-weight: bold; color: #111827; margin-top: 2px;">$1,348.30 / oz</div>
+                </div>
+                <div style="background: #eff6ff; padding: 10px 14px; border-radius: 8px; flex: 1; min-width: 180px; border: 1px solid #bfdbfe;">
+                    <div style="font-size: 12px; color: #1d4ed8; font-weight: 500;">원화 환산 시장가</div>
+                    <div style="font-size: 17px; font-weight: bold; color: #1e40af; margin-top: 2px;">57,377 원/g</div>
+                </div>
+                <div style="background: #fffbeb; padding: 10px 14px; border-radius: 8px; flex: 1; min-width: 200px; border: 1px solid #fde68a;">
+                    <div style="font-size: 12px; color: #b45309; font-weight: 500;">♻️ 스크랩 매입 추정가 (70~80%)</div>
+                    <div style="font-size: 17px; font-weight: bold; color: #92400e; margin-top: 2px;">40,164 ~ 45,901 원/g</div>
+                </div>
+            </div>
+
+            <!-- 차트 -->
+            
+            <div style="margin: 18px 0; text-align: center; background: #ffffff; padding: 14px; border-radius: 8px; border: 1px solid #e5e7eb;">
+                <div style="font-weight: 600; font-size: 14px; color: #4b5563; margin-bottom: 8px; text-align: left;">📈 Trading Economics 1년 종가 시세 차트</div>
+                <img src="./%5B%EB%B0%B1%EA%B8%88%5D_1%EB%85%84_%EC%8B%9C%EC%84%B8%EC%B0%A8%ED%8A%B8_2026-12-08.png" alt="백금 차트" style="max-width: 100%; height: auto; border-radius: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.08);">
+                <div style="font-size: 12px; color: #9ca3af; margin-top: 6px; text-align: right;"><a href="https://tradingeconomics.com/commodity/platinum" target="_blank" style="color: #9ca3af;">Trading Economics 바로가기 ↗</a></div>
+            </div>
+
+            <!-- 뉴스 목록 -->
+            <div style="margin: 18px 0;">
+                <h3 style="font-size: 16px; color: #1f2937; margin-bottom: 10px;">📰 최근 주요 뉴스 요약 및 출처 (27건)</h3>
+                <ul style="padding-left: 20px; margin: 0;">
+                    
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxPUHdrQXZnVTFHU0ZfNThxTkVOSTJFUHpoNHZnYzg3Tzd1Z1JEWEhxTWg5R1MwaFRvZEh4Z0NTNnNCeVQ4MGpMNmcwR3RKaFIyOWpCVGlBcXJwQnVvMmZMOTMtaXFKd204NUhHTjBtRFdGNWVfVFR6QXRVVHRyNk9OWFBCWXZqcHAxY2ZWXw?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">Platinum-based catalyst boosts hydrogen fuel cell power by 20% - Interesting Engineering ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">Interesting Engineering (검색 수집)</span> | 일시: Tue, 08 Dec 2026 03:41:00 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">Platinum-based catalyst boosts hydrogen fuel cell power by 20% Interesting Engineering...</div>
+                </li>
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTWEySTRBT2NaeFdIeV8zVWRPTkFKUTJJb0RwSTJzamJsUkkwWWpPUEhpU0xuc3IyRkx1RVU1WXJ1WVNqbmdvMUFYblV5MUFSSGppMGV1U3Z4bjlFRWdIc1lhcmQ5UHpBM0swa1Q5X0xyZ0g4LV9Idk15WUl5U1RmVWZFMzVZcEZHZjdmRHFkREZleHRVd2Znc1lFZzVEcXlpcFAwM195c0d0ODV1WERnb0ttVzNrd1hRZlJB?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">Platinum Price Forecast: Weak Jobs Fuel Rebound as Fed Decision Nears - FXEmpire ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">FXEmpire (검색 수집)</span> | 일시: Mon, 07 Dec 2026 14:23:02 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">Platinum Price Forecast: Weak Jobs Fuel Rebound as Fed Decision Nears FXEmpire...</div>
+                </li>
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUHM1Tl9fT3NoWWdQcHNwY3ducFZMRTg4dTRxLUVDZkphYzJJb1lqX1JuMzVqT213cFlZVjdQbVpBZzNQb3g0YWthSzF1dkFsRlVNa1hxakRFVHlWOEVSRmMwOVFtblE3SHhCSU9zNnozNWJHREdmamVDRWFpTVhleUd2WGNhLTU3V0g4a2xwNUtXc3VHYnNWNWFSUzNENzZzN25OcWU0dkpfQXVLb3FWN3VNV3hDZUJSQUVKTkd0dWl2UQ?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">First Look: The A. Lange & Söhne Odysseus now in Platinum - Monochrome Watches ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">Monochrome Watches (검색 수집)</span> | 일시: Mon, 07 Dec 2026 09:01:32 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">First Look: The A. Lange & Söhne Odysseus now in Platinum Monochrome Watches...</div>
+                </li>
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMieEFVX3lxTFBKbnBCUl9GLVFLMHhtRXlUVXpKR0h4bGgwZlpRWlByT1I1WDFZbkJlNWJzdnFLb0F0ajRYTnMtVHU5RDZmV0dLdWFYeEE0ODFTVGdrbks2TEgxbFEwTkRRczRrcFB0ZlJqMFV5dUJueFdJTUE5al8zNw?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">Introducing: The A. Lange & Söhne Odysseus Platinum - Hodinkee ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">Hodinkee (검색 수집)</span> | 일시: Mon, 07 Dec 2026 09:00:00 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">Introducing: The A. Lange & Söhne Odysseus Platinum Hodinkee...</div>
+                </li>
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOSzdWcDQzdUN1OFZVX2Y0QkpCVnFSbXM0cFNBSHM1dzJ0OUF2V3pubS14S29IcEpZQ0pRNWFOSDJXb3VCS0FGdW5XRThyWThlME5MUlNINVltMkJRalVrc3UzbTE5emtuUXRJdmh0Z3NWNUl2dzBNMTR3dFB0TlRXN2MyWktSYmdiVktpcUlDOW5fblplNDdLb0dDUlFUSVBib3JicEg5cHFacmxENGlYckZ3cjFIZw?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">Amex Platinum's $600 hotel credit now comes with a catch starting in 2027 - Yahoo Finance ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">Yahoo Finance (검색 수집)</span> | 일시: Mon, 07 Dec 2026 21:35:22 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">Amex Platinum's $600 hotel credit now comes with a catch starting in 2027 Yahoo Finance...</div>
+                </li>
+                </ul>
+            </div>
+
+            <!-- Gemma 4 분석 -->
+            <div style="margin-top: 20px; background: #f8fafc; border-left: 4px solid #3b82f6; padding: 16px; border-radius: 0 8px 8px 0;">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+                    <h3 style="font-size: 16px; color: #1e3a8a; margin: 0;">🔍 시장 분석 및 향후 여파 코멘트 (Gemma 4)</h3>
+                    <button onclick="copySectionText('metal-9-analysis')" style="padding: 4px 10px; font-size: 12px; background: #3b82f6; color: white; border: none; border-radius: 4px; cursor: pointer;">📋 분석 텍스트 복사</button>
+                </div>
+                <div id="metal-9-analysis">
+                    <p style="margin: 8px 0; line-height: 1.7; color: #374151;"><strong>1. 이슈 판정</strong>: 중요 이슈 발생 (백금 기반 수소연료전지 효율 향상 기술 발전과 미국 고용 지표 부진에 따른 연준 금리 인하 기대감이 겹치며 백금 수요 구조 변화 및 가격 반등 요인이 동시에 작용함)</p>
+<p style="margin: 8px 0; line-height: 1.7; color: #374151;"><strong>2. 핵심 내용 요약</strong>:</p>
+<ul style="margin: 8px 0 12px 0; padding-left: 22px; line-height: 1.7; color: #374151;">
+<li style='margin-bottom: 4px;'><strong>수소연료전지 기술 혁신</strong>: 백금 기반 촉매가 수소연료전지의 출력을 20% 향상시키는 기술적 성과가 발표됨에 따라 친환경 모빌리티 분야에서 백금의 전략적 가치 재부각</li>
+<li style='margin-bottom: 4px;'><strong>매크로 환경과 가격 변동성</strong>: 미국의 고용 지표 부진으로 연방준비제도(Fed)의 금리 인하 기대감이 고조되면서 달러 약세 압력 및 백금 가격 반등을 견인</li>
+<li style='margin-bottom: 4px;'><strong>니치 시장 수요</strong>: 하이엔드 시계(A. Lange & Söhne Odysseus)의 플래티넘 소재 채택 등 전통적인 귀금속·명품 시장에서의 꾸준한 프리미엄 수요 유지</li>
+</ul>
+<p style="margin: 8px 0; line-height: 1.7; color: #374151;"><strong>3. 향후 시장 여파 및 전망 코멘트</strong>:</p>
+<ul style="margin: 8px 0 12px 0; padding-left: 22px; line-height: 1.7; color: #374151;">
+<li style='margin-bottom: 4px;'><strong>원자재 가격 및 글로벌 수급 여파</strong>:</li>
+</ul>
+<p style="margin: 8px 0; line-height: 1.7; color: #374151;">단기적으로는 미국의 통화정책 전환(금리 인하 가능성)과 거시경제 지표에 연동되어 백금 가격의 상방 압력이 우세할 것으로 전망됩니다. 중장기적으로는 내연기관 중심의 전통적 오토캐털리스트(매연저감장치) 수요 감소 우려를 친환경 수소연료전지(FCEV) 효율성 향상이라는 신규 산업 수요가 방어하는 구조로 전환될 가능성이 큽니다. 남아프리카공화국 등 주요 생산국의 공급 불안정성과 맞물려 기술적 수요 모멘텀이 발생할 경우 가격 변동성이 확대될 수 있습니다.</p>
+<ul style="margin: 8px 0 12px 0; padding-left: 22px; line-height: 1.7; color: #374151;">
+<li style='margin-bottom: 4px;'><strong>자동차 부품 및 스크랩 유통 영향</strong>:</li>
+</ul>
+<p style="margin: 8px 0; line-height: 1.7; color: #374151;">수소연료전지 보급 확대 및 기술 개선은 장기적으로 백금 스크랩 회수(Recycling) 시장의 중요성을 더욱 높입니다. 단기적으로는 고철 및 비철 유통 시장에서 촉매(PGM: 백금족 귀금속) 회수율과 품위에 따른 매입·매매 단가 산정의 정밀성이 수익성을 좌우할 것입니다. 특히 폐차 부품(촉매 컨버터) 유통업계는 향후 수소차 상용화 추세와 전통 내연기관 폐차 물량 감소 사이에서 백금족 회수 기술력 확보 및 투명한 고부가가치 스크랩 유통 체계 구축이 필수적입니다.</p>
+                </div>
+            </div>
+        </div>
+        <div id="metal-10" class="metal-card" style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 24px; margin-bottom: 28px; box-shadow: 0 2px 4px rgba(0,0,0,0.03);">
+            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #f3f4f6; padding-bottom: 12px; margin-bottom: 16px;">
+                <h2 style="margin: 0; font-size: 22px; color: #111827;">🚗 10. 팔라듐 <span style="font-size: 16px; color: #6b7280; font-weight: normal;">(Palladium)</span></h2>
+                <span style="background: #e0f2fe; color: #0369a1; padding: 4px 10px; border-radius: 20px; font-size: 12px; font-weight: 600;">PGM (백금족)</span>
+            </div>
+
+            <!-- 단가 뱃지 -->
+            <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 18px;">
+                <div style="background: #f3f4f6; padding: 10px 14px; border-radius: 8px; flex: 1; min-width: 160px;">
+                    <div style="font-size: 12px; color: #6b7280;">국제 종가</div>
+                    <div style="font-size: 16px; font-weight: bold; color: #111827; margin-top: 2px;">$947.50 / oz</div>
+                </div>
+                <div style="background: #eff6ff; padding: 10px 14px; border-radius: 8px; flex: 1; min-width: 180px; border: 1px solid #bfdbfe;">
+                    <div style="font-size: 12px; color: #1d4ed8; font-weight: 500;">원화 환산 시장가</div>
+                    <div style="font-size: 17px; font-weight: bold; color: #1e40af; margin-top: 2px;">40,321 원/g</div>
+                </div>
+                <div style="background: #fffbeb; padding: 10px 14px; border-radius: 8px; flex: 1; min-width: 200px; border: 1px solid #fde68a;">
+                    <div style="font-size: 12px; color: #b45309; font-weight: 500;">♻️ 스크랩 매입 추정가 (70~80%)</div>
+                    <div style="font-size: 17px; font-weight: bold; color: #92400e; margin-top: 2px;">28,224 ~ 32,256 원/g</div>
+                </div>
+            </div>
+
+            <!-- 차트 -->
+            
+            <div style="margin: 18px 0; text-align: center; background: #ffffff; padding: 14px; border-radius: 8px; border: 1px solid #e5e7eb;">
+                <div style="font-weight: 600; font-size: 14px; color: #4b5563; margin-bottom: 8px; text-align: left;">📈 Trading Economics 1년 종가 시세 차트</div>
+                <img src="./%5B%ED%8C%94%EB%9D%BC%EB%93%90%5D_1%EB%85%84_%EC%8B%9C%EC%84%B8%EC%B0%A8%ED%8A%B8_2026-12-08.png" alt="팔라듐 차트" style="max-width: 100%; height: auto; border-radius: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.08);">
+                <div style="font-size: 12px; color: #9ca3af; margin-top: 6px; text-align: right;"><a href="https://tradingeconomics.com/commodity/palladium" target="_blank" style="color: #9ca3af;">Trading Economics 바로가기 ↗</a></div>
+            </div>
+
+            <!-- 뉴스 목록 -->
+            <div style="margin: 18px 0;">
+                <h3 style="font-size: 16px; color: #1f2937; margin-bottom: 10px;">📰 최근 주요 뉴스 요약 및 출처 (25건)</h3>
+                <ul style="padding-left: 20px; margin: 0;">
+                    
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxQYU41SjBwdFRDanUwd1NsTE1JWngyNVc3Rmx0UXEwUktmRi1uVmN5bXVxUkxkblJhaXg2LUZvcldaQ0s5MHAwQjR2U1U1TzB2a21NNFRWc1FCUldqVHBDZEhLTF9zTUFDaVVtdzJ0RjM4QnRJTjFtb2FEdGRSclJxNFl2LUdjUXZHNEZwOXBUTWYtMFR3SFI0WEhYZjREZ0VFVUJ2c0lBNFZ2RW44WHg4U0NyQ0ppbHZrMXU0UW1n?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">Precious metals COT data shows bullish extremes across silver, gold, and palladium - Kitco ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">Kitco (검색 수집)</span> | 일시: Mon, 07 Dec 2026 19:36:47 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">Precious metals COT data shows bullish extremes across silver, gold, and palladium Kitco...</div>
+                </li>
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWnc1OExLdFJYaXZfU3h3SE1UQmV2OF94bW54djhYS0N6a0tSdDBBQTFVOHY2YkdDbW94TVJ2c05qbVdtZWsyR2lENWx4ZjU1TkVNNVMyWDVzaWpnRHBHMW5YbkFCWjhjXzJFR2Y4ZHZETHNKUk13eHJxTFZGXzV0SUEwRG1RbHhMMEpvT0NNYTJmeFptQlJHSVR3M0huYW5ycnFkbzYzdkNUb09vaW9Oc1VfWS1Jd3I1akpWSGsxcnMwZWVGOEhyWEtnd2NHdVIxSGo3MHFVVlR4TG41N1B6QlQ5VGpldw?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">South Haven Mistletoe Market enters 40th year - The Herald Palladium ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">The Herald Palladium (검색 수집)</span> | 일시: Mon, 07 Dec 2026 22:16:51 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">South Haven Mistletoe Market enters 40th year The Herald Palladium...</div>
+                </li>
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxOdVUtWE1aRW1VZEo0UUpNbFlVR1RnZDZFYUJGbzhqdy1tTzZfNERnZzVNZmpCdWQta2FpQ2diX2tLVGFZM3R1VjkwbzlNRUVRYTBiWEhNdTdHYVBmY2Z2cGFTbmtfY0dpd1FkX2V1MGh6YXZ2Q3p2Yjl2bXF4QTgtVllGOXJHWDFsUkExSUFhZUxUb2xhR2FaWGthQ2RVakNLNERiZ2xNVGFJcmd1VGtiOEozR0V1eFRxVDZhRU0yWmZEQTZRRGdFZ2JRM1M1UQ?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">Palladium Hotel Group accelerates international expansion with five new openings in 2027 - Travel2Latam ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">Travel2Latam (검색 수집)</span> | 일시: Mon, 07 Dec 2026 14:02:38 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">Palladium Hotel Group accelerates international expansion with five new openings in 2027 Travel2Latam...</div>
+                </li>
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxQc2FuV2lWUHlqMl9qeGhtTjNTeUVKdlVTeGJjUGVDNFFyOG9HMk9FTnZNUXI5UDM2U09BZXlSZ3FpMjREQ0Q2bkEzS042ZmlPTGxtQzZzMHRNeEZDTU92OTRxWXB6U01hUFNlUnhPX2h2QUZwOFVnamNmSmpfMzd6OVJwbFFaa1FpRDBfZndmT0RfWHRfaW1LUi1QQURlS1VOYW5mbU5zTkQ?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">December 7 U.S. Market Update: Support and Resistance Levels for 18 Instruments (Gold, Silver, Platinum, Palladium, Crude Oil, Natural Gas, Copper, and Ten Major Currency Pairs) - Moomoo ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">Moomoo (검색 수집)</span> | 일시: Mon, 07 Dec 2026 14:19:08 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">December 7 U.S. Market Update: Support and Resistance Levels for 18 Instruments (Gold, Silver, Platinum, Palladium, Crude Oil, Natural Gas, Copper, and Ten Major Currency Pairs) Moomoo...</div>
+                </li>
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMi0gJBVV95cUxNa3ZGY0RicXFjZlNKZ2NKckxBMmF6SnI2QmUxOGUtSUNkWVU4V20tWDJXN19hOUtxbDAzaE1rZkRHZEFnRS1OMHlCSVpiVWJhX3l4Y3h3STZ3N0VCTXQwRjUteVJJeDlsUlJyZV8tVTd2QVROSkxkcGs1cXpkelhfNmhPNkhNSm9vQ0hlQ1JkRk5VcEVPNG9ZanYzOUFWcFE1M1VMQUFERjQ2UWFQRXZiN2NBc1pRNWd1NFF0SGRlaG50ajV6SnJLUkJZZXh6MXoxY1Y1TkV6RVdaNnFhZjVUdkVyUFdkTk5USGt6ajRwT042X0lwdWNGeGlPZllFQjMzbGZMMlhCUU1BM1FuLXRGV1hsOHFUNWhkV2l5M0lLMmc0aHZ6TDZlY2lPLWpnSlpDb0V0U1J0eGozc0psV3gzWnk5ZV9uN0FEWlcwWXBKalBxdw?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">Precious metals futures and stocks rally together, platinum and palladium strengthen, NY gold returns to 3,800! Spot silver trading overall turns quiet [SMM Flash] - Shanghai Metals Market ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">Shanghai Metals Market (검색 수집)</span> | 일시: Mon, 07 Dec 2026 09:53:00 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">Precious metals futures and stocks rally together, platinum and palladium strengthen, NY gold returns to 3,800! Spot silver trading overall turns quiet [SMM Flash] Shanghai Metals Market...</div>
+                </li>
+                </ul>
+            </div>
+
+            <!-- Gemma 4 분석 -->
+            <div style="margin-top: 20px; background: #f8fafc; border-left: 4px solid #3b82f6; padding: 16px; border-radius: 0 8px 8px 0;">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+                    <h3 style="font-size: 16px; color: #1e3a8a; margin: 0;">🔍 시장 분석 및 향후 여파 코멘트 (Gemma 4)</h3>
+                    <button onclick="copySectionText('metal-10-analysis')" style="padding: 4px 10px; font-size: 12px; background: #3b82f6; color: white; border: none; border-radius: 4px; cursor: pointer;">📋 분석 텍스트 복사</button>
+                </div>
+                <div id="metal-10-analysis">
+                    <p style="margin: 8px 0; line-height: 1.7; color: #374151;"><strong>1. 이슈 판정</strong>: 단순 시황 (팔라듐 관련 금융 투자 시장의 강세 신호가 포착되었으나, 실물 자동차 부품 및 스크랩 시장에 즉각적인 구조적 변화를 일으킬 만한 직접적 실물 이슈는 없음. 기사 2와 3은 지명 및 호텔 브랜드명으로 원자재 시장과 무관한 노이즈임)</p>
+<p style="margin: 8px 0; line-height: 1.7; color: #374151;"><strong>2. 핵심 내용 요약</strong></p>
+<ul style="margin: 8px 0 12px 0; padding-left: 22px; line-height: 1.7; color: #374151;">
+<li style='margin-bottom: 4px;'><strong>COT(Commitments of Traders) 데이터 강세 극단성 포착</strong>: 키트코(Kitco) 보도에 따르면, 은·금과 함께 팔라듐의 COT 보고서상 투기적 포지션에서 강세(Bullish) 극단성이 관측됨.</li>
+<li style='margin-bottom: 4px;'><strong>실물 시장과 무관한 동음이의어 노이즈 혼재</strong>: 'The Herald Palladium'(지역 마켓 행사) 및 'Palladium Hotel Group'(호텔 체인 확장) 등 원자재와 무관한 단순 키워드 검색 결과가 다수 포함됨.</li>
+</ul>
+<p style="margin: 8px 0; line-height: 1.7; color: #374151;"><strong>3. 향후 시장 여파 및 전망 코멘트</strong></p>
+<ul style="margin: 8px 0 12px 0; padding-left: 22px; line-height: 1.7; color: #374151;">
+<li style='margin-bottom: 4px;'><strong>원자재 가격 및 글로벌 수급 여파</strong>:</li>
+<li style='margin-bottom: 4px;'><em>단기 가격 및 수급 전망</em>: COT 데이터의 강세 극단성은 투기적 매수세 유입 또는 숏 커버링(Short Covering) 가능성을 시사하므로, 단기적으로 팔라듐 가격의 변동성(Spike)이 확대될 수 있습니다.</li>
+<li style='margin-bottom: 4px;'><em>글로벌 공급망 동향</em>: 주된 수요처인 내연기관(특히 가솔린 차량) 배기가스 저감 장치(촉매 변환기) 수요의 장기 감소세 속에서도, 러시아 등 주요 공급국의 지정학 리스크나 선물 시장의 수급 불균형이 가격을 일시적으로 견인하는 국면입니다.</li>
+<li style='margin-bottom: 4px;'><strong>자동차 부품 및 스크랩 유통 영향</strong>:</li>
+<li style='margin-bottom: 4px;'><em>국내 고철/비철 유통 단가</em>: 선물 시장 중심의 강세 시그널이 즉각적으로 국내 비철 스크랩(특히 폐촉매) 매입가에 반영되기까지는 시차가 존재합니다. 다만, 투기적 가격 변동성이 커질 경우 유통상의 눈치보기가 심화될 수 있습니다.</li>
+<li style='margin-bottom: 4px;'><em>폐차 부품 매입·매매가 및 재생 시장</em>: 폐촉매 내 팔라듐/로듐/백금 회수 사업자 입장에서는 귀금속 시세 변동 리스크가 커지므로, 재고 보유 전략에 보수적인 접근이 요구됩니다. 단기 시세 상승을 기대하고 폐촉매 홀딩을 하기보다는, 실시간 국제 시세와 제련소 정산 조건(회수율, 수수료)을 면밀히 연동하여 리스크를 헷지(Hedge)하는 실무적 대응이 필요합니다.</li>
+</ul>
+                </div>
+            </div>
+        </div>
+        <div id="metal-11" class="metal-card" style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 24px; margin-bottom: 28px; box-shadow: 0 2px 4px rgba(0,0,0,0.03);">
+            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #f3f4f6; padding-bottom: 12px; margin-bottom: 16px;">
+                <h2 style="margin: 0; font-size: 22px; color: #111827;">💎 11. 로듐 <span style="font-size: 16px; color: #6b7280; font-weight: normal;">(Rhodium)</span></h2>
+                <span style="background: #e0f2fe; color: #0369a1; padding: 4px 10px; border-radius: 20px; font-size: 12px; font-weight: 600;">PGM (백금족)</span>
+            </div>
+
+            <!-- 단가 뱃지 -->
+            <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 18px;">
+                <div style="background: #f3f4f6; padding: 10px 14px; border-radius: 8px; flex: 1; min-width: 160px;">
+                    <div style="font-size: 12px; color: #6b7280;">국제 종가</div>
+                    <div style="font-size: 16px; font-weight: bold; color: #111827; margin-top: 2px;">$8,800.00 / oz</div>
+                </div>
+                <div style="background: #eff6ff; padding: 10px 14px; border-radius: 8px; flex: 1; min-width: 180px; border: 1px solid #bfdbfe;">
+                    <div style="font-size: 12px; color: #1d4ed8; font-weight: 500;">원화 환산 시장가</div>
+                    <div style="font-size: 17px; font-weight: bold; color: #1e40af; margin-top: 2px;">374,482 원/g</div>
+                </div>
+                <div style="background: #fffbeb; padding: 10px 14px; border-radius: 8px; flex: 1; min-width: 200px; border: 1px solid #fde68a;">
+                    <div style="font-size: 12px; color: #b45309; font-weight: 500;">♻️ 스크랩 매입 추정가 (70~80%)</div>
+                    <div style="font-size: 17px; font-weight: bold; color: #92400e; margin-top: 2px;">262,137 ~ 299,585 원/g</div>
+                </div>
+            </div>
+
+            <!-- 차트 -->
+            
+            <div style="margin: 18px 0; text-align: center; background: #ffffff; padding: 14px; border-radius: 8px; border: 1px solid #e5e7eb;">
+                <div style="font-weight: 600; font-size: 14px; color: #4b5563; margin-bottom: 8px; text-align: left;">📈 Trading Economics 1년 종가 시세 차트</div>
+                <img src="./%5B%EB%A1%9C%EB%93%90%5D_1%EB%85%84_%EC%8B%9C%EC%84%B8%EC%B0%A8%ED%8A%B8_2026-12-08.png" alt="로듐 차트" style="max-width: 100%; height: auto; border-radius: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.08);">
+                <div style="font-size: 12px; color: #9ca3af; margin-top: 6px; text-align: right;"><a href="https://tradingeconomics.com/commodity/rhodium" target="_blank" style="color: #9ca3af;">Trading Economics 바로가기 ↗</a></div>
+            </div>
+
+            <!-- 뉴스 목록 -->
+            <div style="margin: 18px 0;">
+                <h3 style="font-size: 16px; color: #1f2937; margin-bottom: 10px;">📰 최근 주요 뉴스 요약 및 출처 (3건)</h3>
+                <ul style="padding-left: 20px; margin: 0;">
+                    
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtaV8zMHNaSEZJbEhBeWtNVHNnOFBDeGFiNEx2N2MxS2F1UHFWdUEwQU5PdjdQazNvY1Bsd1kzYTFzc2ZzWm43VEJ5bVFCYWNxOTkwS1Q2aVk?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">Rhodium Price Canada Today | Live Rhodium Price in CAD - Kitco ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">Kitco (검색 수집)</span> | 일시: Tue, 08 Dec 2026 00:00:00 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">Rhodium Price Canada Today | Live Rhodium Price in CAD Kitco...</div>
+                </li>
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxOREtUMUNlVmVXY3R5ZFY3cFhTaHBYODB0cUNvY2tKcFVEdjFNRkk0TmJNbzVJNUNBazJWd0tMcE9VYkhHdTI5ekRJRmVKZklYUGNHWkxMb25VN3lWN01pSmFGbEV4YXlMR0R0SWF1MmlUTWFobEZ3NnJSdFBheHVhSzlabEFZM1VqTU5raEp4eThNWk5ueVNEb3pRVFJkekVIOUhRdEl3?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">Rhodium maps China's data centre surge in Southeast Asia - Certified Strategic ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">Certified Strategic (검색 수집)</span> | 일시: Mon, 07 Dec 2026 08:04:16 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">Rhodium maps China's data centre surge in Southeast Asia Certified Strategic...</div>
+                </li>
+                <li style="margin-bottom: 12px;">
+                    <a href="https://news.google.com/rss/articles/CBMieEFVX3lxTE9kdjkwV3ZDLUxzOTA1czRxMDlwQWRzSjBMVFJQYThyOFZIajVDRjlucVlqNlpBSFVway1zX0RiV25rYktPMi1NSGZkTFFqLVh5b2lfNXpKcUU2MmwtZzhKY3FCLUlyUWRwZFdxcTlma1JIMGU5enJIbQ?oc=5" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold; font-size: 15px; display: inline-block;">Rhodium Tracks Chinese Data Centre Expansion Across Southeast Asia - Limapagi ↗</a>
+                    <div style="font-size: 13px; color: #6b7280; margin: 3px 0;">출처: <span style="color: #4b5563; font-weight: 500;">Limapagi (검색 수집)</span> | 일시: Mon, 07 Dec 2026 18:55:00 GMT</div>
+                    <div style="font-size: 13.5px; color: #4b5563; line-height: 1.5; background: #f9fafb; padding: 6px 10px; border-radius: 4px; margin-top: 4px;">Rhodium Tracks Chinese Data Centre Expansion Across Southeast Asia Limapagi...</div>
+                </li>
+                </ul>
+            </div>
+
+            <!-- Gemma 4 분석 -->
+            <div style="margin-top: 20px; background: #f8fafc; border-left: 4px solid #3b82f6; padding: 16px; border-radius: 0 8px 8px 0;">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+                    <h3 style="font-size: 16px; color: #1e3a8a; margin: 0;">🔍 시장 분석 및 향후 여파 코멘트 (Gemma 4)</h3>
+                    <button onclick="copySectionText('metal-11-analysis')" style="padding: 4px 10px; font-size: 12px; background: #3b82f6; color: white; border: none; border-radius: 4px; cursor: pointer;">📋 분석 텍스트 복사</button>
+                </div>
+                <div id="metal-11-analysis">
+                    <p style="margin: 8px 0; line-height: 1.7; color: #374151;"><strong>1. 이슈 판정</strong>: 단순 시황 (로듐 가격 조회 서비스 제공 및 동남아시아 내 중국계 데이터센터 인프라 확장 추적 등 이중적 의미의 키워드 노출로 인한 시장 변동성 요인은 직접적이지 않음)</p>
+<p style="margin: 8px 0; line-height: 1.7; color: #374151;"><strong>2. 핵심 내용 요약</strong>:</p>
+<ul style="margin: 8px 0 12px 0; padding-left: 22px; line-height: 1.7; color: #374151;">
+<li style='margin-bottom: 4px;'>Kitco 등 주요 금융 매체를 통해 캐나다 및 글로벌 시장의 실시간 로듐 가격 조회 및 시세 트렌드 확인 지속.</li>
+<li style='margin-bottom: 4px;'>'Rhodium(로듐)'이라는 명칭이 귀금속 시장 시황 외에도, 동남아시아 지역 내 중국 데이터센터 확장 흐름을 분석·추적하는 리서치/컨설팅 기관명(Rhodium Group)으로도 기사에 동시 반영됨.</li>
+</ul>
+<p style="margin: 8px 0; line-height: 1.7; color: #374151;"><strong>3. 향후 시장 여파 및 전망 코멘트</strong>:</p>
+<ul style="margin: 8px 0 12px 0; padding-left: 22px; line-height: 1.7; color: #374151;">
+<li style='margin-bottom: 4px;'><strong>원자재 가격 및 글로벌 수급 여파</strong>:</li>
+<li style='margin-bottom: 4px;'>금번 수집된 뉴스 내에 귀금속으로서의 로듐 수급(남아프리카공화국 광산 생산량, 자동차 촉매용 수요 등)을 직접적으로 흔들 실질적 공급 차질이나 수요 급변 요인은 확인되지 않음.</li>
+<li style='margin-bottom: 4px;'>단기적으로 로듐 가격은 기존의 내연기관 자동차 배기가스 저감 장치(촉매컨버터) 수요와 전반적인 귀금속 시장의 거시경제 지표 연동성에 따라 박스권 내 완만한 등락을 보일 것으로 예상됨.</li>
+<li style='margin-bottom: 4px;'><strong>자동차 부품 및 스크랩 유통 영향</strong>:</li>
+<li style='margin-bottom: 4px;'>실질적인 원자재 수급 이슈가 부재하므로, 국내 고철 및 비철(백금족 스크랩) 유통 시장에 즉각적인 단가 변동 충격은 없을 것으로 판단됨.</li>
+<li style='margin-bottom: 4px;'>다만, 폐차 촉매컨버터 등 로듐 함유 부품의 매입 및 매매 시에는 Kitco 등 글로벌 실시간 시세(CAD/USD 기준)에 연동된 기존 보수적 기준 단가가 유지될 것이며, 현장 유통업계는 급격한 시세 변동보다는 실수요 중심의 안정적인 재고 관리가 요구됨.</li>
+</ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- 💬 실시간 익명 한줄 메모장 섹션 -->
+        <section id="memoBoardSection" class="memo-board">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; flex-wrap: wrap; gap: 8px;">
+                <div style="display: flex; align-items: center; gap: 8px;">
+                    <span style="font-size: 20px;">💬</span>
+                    <h3 style="font-size: 18px; font-weight: 700; color: #0f172a; margin: 0;">익명 한줄 요청 & 문의 메모장</h3>
+                    <span style="background: #eff6ff; color: #2563eb; font-size: 11.5px; font-weight: 700; padding: 3px 8px; border-radius: 12px; border: 1px solid #bfdbfe;">익명 실시간</span>
+                </div>
+                <span style="font-size: 12.5px; color: #64748b;">원자재 품목 추가 희망, 시세 제보, 건의사항을 자유롭게 남겨주세요</span>
+            </div>
+
+            <!-- Input Form -->
+            <form id="commentForm" onsubmit="handleCommentSubmit(event)" style="display: grid; grid-template-columns: 1fr; gap: 10px; margin-bottom: 1.5rem;">
+                <!-- Honeypot (Spam trap) -->
+                <input type="text" id="hp_url_check" name="website_url" style="display:none !important;" tabindex="-1" autocomplete="off">
+                
+                <div style="display: flex; gap: 10px; flex-wrap: wrap;" class="memo-form-inputs">
+                    <input type="text" id="commentAuthor" class="memo-input" placeholder="닉네임 (예: 구리유통인)" maxlength="15" required style="width: 150px;">
+                    <input type="text" id="commentText" class="memo-input" placeholder="요청사항이나 문의 내용을 입력해주세요 (최대 120자)" maxlength="120" required style="flex: 1; min-width: 240px;">
+                    <div style="display: flex; gap: 6px; align-items: center;">
+                        <span id="mathQuizLabel" style="font-size: 13px; color: #2563eb; font-weight: 700; white-space: nowrap; font-family: monospace;">3 + 4 =</span>
+                        <input type="number" id="mathAnswer" class="memo-input" placeholder="답" required style="width: 48px; text-align: center; padding: 9px 4px;">
+                        <button type="submit" id="btnSubmitMemo" class="memo-btn">등록</button>
+                    </div>
+                </div>
+            </form>
+
+            <!-- Comments List -->
+            <div id="commentsList" style="display: flex; flex-direction: column; gap: 8px;">
+                <!-- Dynamic Items rendered here -->
+            </div>
+        </section>
+
+        <footer style="text-align: center; color: #94a3b8; font-size: 13px; margin: 40px 0 20px 0;">
+            ThePathLab Metal News Briefing System | Data Sources: Trading Economics, Mining.com, Naver Finance
+        </footer>
+    </div>
+
+    <div id="toast" class="toast"></div>
+
+    <script>
+        function showToast(msg) {
+            const t = document.getElementById('toast');
+            t.innerText = msg;
+            t.style.display = 'block';
+            setTimeout(() => { t.style.display = 'none'; }, 3000);
+        }
+
+        function copyPriceTable() {
+            const table = document.getElementById('naver-copy-table');
+            const range = document.createRange();
+            range.selectNode(table);
+            window.getSelection().removeAllRanges();
+            window.getSelection().addRange(range);
+            try {
+                document.execCommand('copy');
+                window.getSelection().removeAllRanges();
+                showToast('✅ 네이버 블로그용 표가 복사되었습니다! 네이버 글쓰기 화면에 Ctrl+V로 붙여넣으세요.');
+            } catch(e) {
+                alert('복사 실패: 표를 직접 마우스로 드래그하여 Ctrl+C 로 복사해 주세요.');
+            }
+        }
+
+        function copySectionText(elementId) {
+            const el = document.getElementById(elementId);
+            if (!el) return;
+            const text = el.innerText;
+            navigator.clipboard.writeText(text).then(() => {
+                showToast('📋 분석 코멘트 텍스트가 복사되었습니다!');
+            }).catch(() => {
+                const range = document.createRange();
+                range.selectNode(el);
+                window.getSelection().removeAllRanges();
+                window.getSelection().addRange(range);
+                document.execCommand('copy');
+                window.getSelection().removeAllRanges();
+                showToast('📋 분석 코멘트 텍스트가 복사되었습니다!');
+            });
+        }
+
+        // === 💬 익명 한줄 요청 & 문의 메모장 로직 ===
+        let numA = Math.floor(Math.random() * 8) + 2;
+        let numB = Math.floor(Math.random() * 8) + 1;
+        let correctSum = numA + numB;
+        const quizEl = document.getElementById('mathQuizLabel');
+        if (quizEl) quizEl.innerText = numA + ' + ' + numB + ' =';
+
+        const pageKey = 'metals_memo_' + '2026-12-08';
+
+        function getComments() {
+            try {
+                const data = localStorage.getItem(pageKey);
+                return data ? JSON.parse(data) : [];
+            } catch(e) { return []; }
+        }
+
+        function escapeHtml(str) {
+            if (!str) return '';
+            return String(str)
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#039;');
+        }
+
+        function renderComments() {
+            const listEl = document.getElementById('commentsList');
+            if (!listEl) return;
+            const comments = getComments();
+            if (comments.length === 0) {
+                listEl.innerHTML = '<div style="text-align:center; padding:18px; color:#94a3b8; font-size:13.5px; background:#f8fafc; border-radius:8px; border:1px dashed #cbd5e1;">✏️ 아직 등록된 문의나 요청사항이 없습니다. 첫 번째 의견을 남겨보세요!</div>';
+                return;
+            }
+            listEl.innerHTML = comments.slice().reverse().map(c => `
+                <div class="memo-item">
+                    <div style="display:flex; align-items:center; gap:10px; flex:1; min-width:0;">
+                        <strong style="color:#2563eb; font-size:13.5px; white-space:nowrap;">${escapeHtml(c.author)}</strong>
+                        <span style="color:#334155; font-size:13.5px; word-break:break-all;">${escapeHtml(c.text)}</span>
+                    </div>
+                    <span style="font-size:12px; color:#94a3b8; white-space:nowrap;">${escapeHtml(c.time)}</span>
+                </div>
+            `).join('');
+        }
+
+        function handleCommentSubmit(e) {
+            e.preventDefault();
+            // 1. 허니팟 스팸 봇 필터
+            if (document.getElementById('hp_url_check').value !== '') {
+                return false;
+            }
+            // 2. 산수 캡차 검증
+            const userAns = parseInt(document.getElementById('mathAnswer').value);
+            if (userAns !== correctSum) {
+                alert('스팸 방지 산수 문제의 정답이 올바르지 않습니다.');
+                return false;
+            }
+            // 3. 쿨다운 검사 (10초)
+            const lastPost = localStorage.getItem('last_metals_memo_time');
+            const now = Date.now();
+            if (lastPost && now - parseInt(lastPost) < 10000) {
+                alert('도배 방지를 위해 10초 후에 다시 작성하실 수 있습니다.');
+                return false;
+            }
+
+            const author = document.getElementById('commentAuthor').value.trim();
+            const text = document.getElementById('commentText').value.trim();
+            if (!author || !text) return;
+
+            const d = new Date();
+            const timeStr = (d.getMonth()+1) + '/' + d.getDate() + ' ' + String(d.getHours()).padStart(2,'0') + ':' + String(d.getMinutes()).padStart(2,'0');
+
+            const comments = getComments();
+            comments.push({ author, text, time: timeStr });
+            localStorage.setItem(pageKey, JSON.stringify(comments));
+            localStorage.setItem('last_metals_memo_time', now.toString());
+
+            document.getElementById('commentText').value = '';
+            document.getElementById('mathAnswer').value = '';
+            renderComments();
+            showToast('✅ 의견이 성공적으로 등록되었습니다!');
+
+            // 문제 새로고침
+            numA = Math.floor(Math.random() * 8) + 2;
+            numB = Math.floor(Math.random() * 8) + 1;
+            correctSum = numA + numB;
+            if (quizEl) quizEl.innerText = numA + ' + ' + numB + ' =';
+            return false;
+        }
+
+        document.addEventListener('DOMContentLoaded', renderComments);
+    </script>
+</body>
+</html>
+    
